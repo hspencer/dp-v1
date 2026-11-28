@@ -1,0 +1,201 @@
+<html><!-- InstanceBegin template="/Templates/pagina%20derecha%20scrolling.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Ex&aacute;men de Primer A&ntilde;o, Primer Trimestre, 2001</title>
+<!-- InstanceEndEditable --> 
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<style type="text/css">    
+#divUpControl{position:absolute; width:420; left:10; top:25; z-index:1; text-align: right} 
+#divDownControl{position:absolute; width:420; left:10; top:485; z-index:1; text-align: right} 
+#divContainer{position:absolute; width:400; height:410; overflow:hidden; top:50; left:25; clip:rect(0 400 410 0); visibility:visible} 
+#divContent{
+	position:absolute;
+	top:0;
+	left:0;
+	visibility: visible;
+} 
+
+</style>
+<script language="JavaScript">
+<!--
+function MM_displayStatusMsg(msgStr) { //v1.0
+  status=msgStr;
+  document.MM_returnValue = true;
+}
+//-->
+// begin absolutely positioned scrollable area object scripts 
+// Extension developed by David G. Miles 
+// Original Scrollable Area code developed by Thomas Brattli 
+function verifyCompatibleBrowser(){ 
+    this.ver=navigator.appVersion 
+    this.dom=document.getElementById?1:0 
+    this.ie5=(this.ver.indexOf("MSIE 5")>-1 && this.dom)?1:0; 
+    this.ie4=(document.all && !this.dom)?1:0; 
+    this.ns5=(this.dom && parseInt(this.ver) >= 5) ?1:0; 
+ 
+    this.ns4=(document.layers && !this.dom)?1:0; 
+    this.bw=(this.ie5 || this.ie4 || this.ns4 || this.ns5) 
+    return this 
+} 
+bw=new verifyCompatibleBrowser() 
+ 
+ 
+var speed=50 
+ 
+var loop, timer 
+ 
+function ConstructObject(obj,nest){ 
+    nest=(!nest) ? '':'document.'+nest+'.' 
+    this.el=bw.dom?document.getElementById(obj):bw.ie4?document.all[obj]:bw.ns4?eval(nest+'document.'+obj):0; 
+    this.css=bw.dom?document.getElementById(obj).style:bw.ie4?document.all[obj].style:bw.ns4?eval(nest+'document.'+obj):0; 
+    this.scrollHeight=bw.ns4?this.css.document.height:this.el.offsetHeight 
+    this.clipHeight=bw.ns4?this.css.clip.height:this.el.offsetHeight 
+    this.up=MoveAreaUp;this.down=MoveAreaDown; 
+    this.MoveArea=MoveArea; this.x; this.y; 
+    this.obj = obj + "Object" 
+    eval(this.obj + "=this") 
+    return this 
+} 
+function MoveArea(x,y){ 
+    this.x=x;this.y=y 
+    this.css.left=this.x 
+    this.css.top=this.y 
+} 
+ 
+function MoveAreaDown(move){ 
+	if(this.y>-this.scrollHeight+objContainer.clipHeight){ 
+    this.MoveArea(0,this.y-move) 
+    if(loop) setTimeout(this.obj+".down("+move+")",speed) 
+	} 
+} 
+function MoveAreaUp(move){ 
+	if(this.y<0){ 
+    this.MoveArea(0,this.y-move) 
+    if(loop) setTimeout(this.obj+".up("+move+")",speed) 
+	} 
+} 
+ 
+function PerformScroll(speed){ 
+	if(initialised){ 
+		loop=true; 
+		if(speed>0) objScroller.down(speed) 
+		else objScroller.up(speed) 
+	} 
+} 
+ 
+function CeaseScroll(){ 
+    loop=false 
+    if(timer) clearTimeout(timer) 
+} 
+var initialised; 
+function InitialiseScrollableArea(){ 
+    objContainer=new ConstructObject('divContainer') 
+    objScroller=new ConstructObject('divContent','divContainer') 
+    objScroller.MoveArea(0,0) 
+    objContainer.css.visibility='visible' 
+    initialised=true; 
+} 
+// end absolutely positioned scrollable area object scripts 
+
+</script>
+<link href="../../../css/types.css" rel="stylesheet" type="text/css">
+<link href="../../../css/html.css" rel="stylesheet" type="text/css">
+<!-- InstanceBeginEditable name="head" --><!-- InstanceEndEditable --> 
+<script language="JavaScript" type="text/JavaScript">
+<!--
+function MM_reloadPage(init) {  //reloads the window if Nav4 resized
+  if (init==true) with (navigator) {if ((appName=="Netscape")&&(parseInt(appVersion)==4)) {
+    document.MM_pgW=innerWidth; document.MM_pgH=innerHeight; onresize=MM_reloadPage; }}
+  else if (innerWidth!=document.MM_pgW || innerHeight!=document.MM_pgH) location.reload();
+}
+MM_reloadPage(true);
+//-->
+</script>
+<link href="../../../css/html.css" rel="stylesheet" type="text/css">
+<link href="../../../css/types.css" rel="stylesheet" type="text/css">
+</head>
+
+<body background="../../../imag/back/Line-Diag%201.gif" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0" onLoad="InitialiseScrollableArea()">
+<table width="100%" height="100%" border="0" align="right" cellpadding="0" cellspacing="0">
+  <tr>
+    <td align="left" valign="top"><br>
+      <table width="450" height="500" border="0" cellpadding="25" cellspacing="0" bgcolor="#FFFFFF">
+        <tr> 
+          <td width="450" height="500" valign="top" bgcolor="#FFFFFF" class="TEXTOiconos"><div align="justify"> 
+              <p> 
+                <!-- begin absolutely positioned scrollable area object-->
+              </p>
+              <div id="divUpControl"> 
+                <div align="right"><a href="javascript:;" class="piered" onMouseOver="PerformScroll(-7)" onMouseOut="CeaseScroll()">[subir 
+                  texto]</a> </div>
+              </div>
+              <div id="divDownControl"> 
+                <div align="right"><a href="javascript:;" class="piered" onMouseOver="PerformScroll(7)" onMouseOut="CeaseScroll()">[bajar 
+                  texto]</a> </div>
+              </div>
+              <div id="divContainer" class="decorrido"> 
+                <div id="divContent"> <!-- InstanceBeginEditable name="EditRegion1" --><strong> 
+                  Examen de Primer A&ntilde;o<br>
+                  <em><span class="pie">Primer Trimestre, Lunes 4 de Junio de 
+                  2001</span></em></strong> 
+                  <p><br>
+                    <strong>Una nota acerca de la medida</strong></p>
+                  <p>Para los antiguos egipcios el s&iacute;mbolo de la precisi&oacute;n 
+                    era una pluma que serv&iacute;a de pesa en el platillo de 
+                    la balanza donde se pesaban las almas. Aquella pluma ligera 
+                    se llamaba Maat, diosa de la balanza. El jerogl&iacute;fico 
+                    de Maat indicaba tambi&eacute;n la unidad de longitud, los 
+                    33 cent&iacute;metros del ladrillo unitario, y tambi&eacute;n 
+                    el tono fundamental de la flauta.<br>
+                    Pero la virtud de este dios pluma no radicaba en servir de 
+                    medida o referencia, sino m&aacute;s bien, en su capacidad 
+                    de aunar las medidas fundamentales en una sola entidad, pues 
+                    se trataba del dios de la armon&iacute;a y del orden. Es decir, 
+                    su potencia radicaba en ser tanto medida de juicio, ser ladrillo 
+                    o nota musical y prevalecer inm&oacute;vil en su forma de 
+                    pluma.<br>
+                    <br>
+                    Esta etapa inicial ha sido de m&uacute;ltiples brotaciones, 
+                    y en su calidad de primeras, aparecen con el apetito por la 
+                    medida, por tener algo que permita fijar lo que se est&aacute; 
+                    viendo, que nos permita nombrarlo. Quiz&aacute; el hecho de 
+                    nombrar signifique en cierta forma darle a lo visto, una primera 
+                    medida o un primer distingo.<br>
+                    Se trata de atrapar algo que por su naturaleza es movible 
+                    y permite ser trasladado, ser llevado a otro campo sin perder 
+                    su facultad fundamental. <br>
+                    Atrapar una medida significa lograr una abstracci&oacute;n. 
+                    Y en el estudio, tener esta abstracci&oacute;n significa que 
+                    se est&aacute; en posesi&oacute;n de algo cierto, algo que 
+                    nos permite trasladarnos a otro campo, mirar a trav&eacute;s 
+                    de &eacute;l o acometer una forma.</p>
+                  <p>Al leer en extenso el &iacute;ndice de faenas realizadas 
+                    en este primer a&ntilde;o, aparecen m&uacute;ltiples puntos 
+                    tocados, partidas o primeras familiarizaciones amarradas entre 
+                    s&iacute;. Pero adem&aacute;s de tener cierta claridad en 
+                    los puntos tocados, la tensi&oacute;n del estudio exige distanciarse 
+                    un segundo de lo concreto de la faena para cuidar la red invisible 
+                    entre estos puntos y formalizar un discurso propio, interno; 
+                    exige asomarse un segundo a este reino de lo trasladable.</p>
+                  <p>En esta primera partida, el juicio para cada alumno es a 
+                    la manera de esta pluma ligera, diosa de la balanza que es 
+                    capaz de trasladarse de una dimensi&oacute;n a otra: <br>
+                    S&oacute;lo cobramos una dimensi&oacute;n donde el alumno 
+                    sea capaz de establecer y sostener una medida para ser trasformada, 
+                    vuelta equivalente en otro campo. </p>
+                  <p>Esta es la entrada a la l&oacute;gica po&eacute;tica del 
+                    oficio, donde lo espont&aacute;neo debe ser sometido a la 
+                    ley de este dios que tiene forma de pluma.<br>
+                  </p>
+                  <p>&nbsp; </p>
+                  <!-- InstanceEndEditable --></div>
+              </div>
+              <!-- end absolutely positioned scrollable area object -->
+              <p><span class="decorrido"> </span></p>
+            </div></td>
+        </tr>
+      </table></td>
+  </tr>
+</table>
+</body>
+<!-- InstanceEnd --></html>

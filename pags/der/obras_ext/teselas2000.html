@@ -1,0 +1,194 @@
+<html><!-- InstanceBegin template="/Templates/pagina%20derecha%20scrolling.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>P&aacute;gina Derecha</title>
+<!-- InstanceEndEditable --> 
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<style type="text/css">    
+#divUpControl{position:absolute; width:420; left:10; top:25; z-index:1; text-align: right} 
+#divDownControl{position:absolute; width:420; left:10; top:485; z-index:1; text-align: right} 
+#divContainer{position:absolute; width:400; height:410; overflow:hidden; top:50; left:25; clip:rect(0 400 410 0); visibility:visible} 
+#divContent{
+	position:absolute;
+	top:0;
+	left:0;
+	visibility: visible;
+} 
+
+</style>
+<script language="JavaScript">
+<!--
+function MM_displayStatusMsg(msgStr) { //v1.0
+  status=msgStr;
+  document.MM_returnValue = true;
+}
+//-->
+// begin absolutely positioned scrollable area object scripts 
+// Extension developed by David G. Miles 
+// Original Scrollable Area code developed by Thomas Brattli 
+function verifyCompatibleBrowser(){ 
+    this.ver=navigator.appVersion 
+    this.dom=document.getElementById?1:0 
+    this.ie5=(this.ver.indexOf("MSIE 5")>-1 && this.dom)?1:0; 
+    this.ie4=(document.all && !this.dom)?1:0; 
+    this.ns5=(this.dom && parseInt(this.ver) >= 5) ?1:0; 
+ 
+    this.ns4=(document.layers && !this.dom)?1:0; 
+    this.bw=(this.ie5 || this.ie4 || this.ns4 || this.ns5) 
+    return this 
+} 
+bw=new verifyCompatibleBrowser() 
+ 
+ 
+var speed=50 
+ 
+var loop, timer 
+ 
+function ConstructObject(obj,nest){ 
+    nest=(!nest) ? '':'document.'+nest+'.' 
+    this.el=bw.dom?document.getElementById(obj):bw.ie4?document.all[obj]:bw.ns4?eval(nest+'document.'+obj):0; 
+    this.css=bw.dom?document.getElementById(obj).style:bw.ie4?document.all[obj].style:bw.ns4?eval(nest+'document.'+obj):0; 
+    this.scrollHeight=bw.ns4?this.css.document.height:this.el.offsetHeight 
+    this.clipHeight=bw.ns4?this.css.clip.height:this.el.offsetHeight 
+    this.up=MoveAreaUp;this.down=MoveAreaDown; 
+    this.MoveArea=MoveArea; this.x; this.y; 
+    this.obj = obj + "Object" 
+    eval(this.obj + "=this") 
+    return this 
+} 
+function MoveArea(x,y){ 
+    this.x=x;this.y=y 
+    this.css.left=this.x 
+    this.css.top=this.y 
+} 
+ 
+function MoveAreaDown(move){ 
+	if(this.y>-this.scrollHeight+objContainer.clipHeight){ 
+    this.MoveArea(0,this.y-move) 
+    if(loop) setTimeout(this.obj+".down("+move+")",speed) 
+	} 
+} 
+function MoveAreaUp(move){ 
+	if(this.y<0){ 
+    this.MoveArea(0,this.y-move) 
+    if(loop) setTimeout(this.obj+".up("+move+")",speed) 
+	} 
+} 
+ 
+function PerformScroll(speed){ 
+	if(initialised){ 
+		loop=true; 
+		if(speed>0) objScroller.down(speed) 
+		else objScroller.up(speed) 
+	} 
+} 
+ 
+function CeaseScroll(){ 
+    loop=false 
+    if(timer) clearTimeout(timer) 
+} 
+var initialised; 
+function InitialiseScrollableArea(){ 
+    objContainer=new ConstructObject('divContainer') 
+    objScroller=new ConstructObject('divContent','divContainer') 
+    objScroller.MoveArea(0,0) 
+    objContainer.css.visibility='visible' 
+    initialised=true; 
+} 
+// end absolutely positioned scrollable area object scripts 
+
+</script>
+<link href="../../../css/types.css" rel="stylesheet" type="text/css">
+<link href="../../../css/html.css" rel="stylesheet" type="text/css">
+<!-- InstanceBeginEditable name="head" --><!-- InstanceEndEditable --> 
+<script language="JavaScript" type="text/JavaScript">
+<!--
+function MM_reloadPage(init) {  //reloads the window if Nav4 resized
+  if (init==true) with (navigator) {if ((appName=="Netscape")&&(parseInt(appVersion)==4)) {
+    document.MM_pgW=innerWidth; document.MM_pgH=innerHeight; onresize=MM_reloadPage; }}
+  else if (innerWidth!=document.MM_pgW || innerHeight!=document.MM_pgH) location.reload();
+}
+MM_reloadPage(true);
+//-->
+</script>
+<link href="../../../css/html.css" rel="stylesheet" type="text/css">
+<link href="../../../css/types.css" rel="stylesheet" type="text/css">
+</head>
+
+<body background="../../../imag/back/Line-Diag%201.gif" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0" onLoad="InitialiseScrollableArea()">
+<table width="100%" height="100%" border="0" align="right" cellpadding="0" cellspacing="0">
+  <tr>
+    <td align="left" valign="top"><br>
+      <table width="450" height="500" border="0" cellpadding="25" cellspacing="0" bgcolor="#FFFFFF">
+        <tr> 
+          <td width="450" height="500" valign="top" bgcolor="#FFFFFF" class="TEXTOiconos"><div align="justify"> 
+              <p> 
+                <!-- begin absolutely positioned scrollable area object-->
+              </p>
+              <div id="divUpControl"> 
+                <div align="right"><a href="javascript:;" class="piered" onMouseOver="PerformScroll(-7)" onMouseOut="CeaseScroll()">[subir 
+                  texto]</a> </div>
+              </div>
+              <div id="divDownControl"> 
+                <div align="right"><a href="javascript:;" class="piered" onMouseOver="PerformScroll(7)" onMouseOut="CeaseScroll()">[bajar 
+                  texto]</a> </div>
+              </div>
+              <div id="divContainer" class="decorrido"> 
+                <div id="divContent"> <!-- InstanceBeginEditable name="EditRegion1" --><span class="titulo">Teselas<br>
+                  </span> <span class="piered">Obra de Traves&iacute;a a Monte 
+                  Pascoal, 2000</span><br>
+                  <br>
+                  <br>
+                  <img src="../../../imag/obras_ext/2000/tesel.JPG" alt="pliegues teselados" width="200" height="198"><br>
+                  <br>
+                  La tesela se estudia en el taller (se parte en presentaci&oacute;n, 
+                  desde el mundo otomano) desde su virtud de repetici&oacute;n 
+                  coherente y cuya ley es el recubrimiento del plano eucl&iacute;deo 
+                  sin huecos ni solapamientos, donde es preciso tener en el pulso 
+                  la simultaneidad del dentro y del fuera, de lo que se termina 
+                  y lo que comienza, de la figura que es peri&oacute;dica y cuya 
+                  forma automodifica su propio calce con la otras, que son iguales. 
+                  Debe rimar su belleza interna con su condici&oacute;n de v&iacute;nculo. 
+                  Se podr&iacute;a decir que es un canto a la continuidad.<br>
+                  En el taller, los alumnos parten a la ciudad a observar el recorrido 
+                  de la luz durante el d&iacute;a en un determinado lugar y a 
+                  partir de una invenci&oacute;n que toma este m&aacute;ximo de 
+                  luces, elaborar una tesela - luz. <br>
+                  Se estudia, tambi&eacute;n, el acto del agua; del lavado de 
+                  pies al interior de la mezquita; y en la ciudad, el modo de 
+                  habitar con el agua y sus distintas magnitudes, como el agua 
+                  dom&eacute;stica y como el agua urbana, como el agua corriente 
+                  y como el agua aquietada, como el agua &uacute;til y como el 
+                  agua ornamental. <br>
+                  Los alumnos construyen una tesela que recibe este escurrir y 
+                  este apozarse del agua construyendo su demora desde la belleza 
+                  del brillo y del reflejo. <br>
+                  <br>
+                  &nbsp;&nbsp;&nbsp;<img src="../../../imag/obras_ext/2000/obratesela.jpg" alt="Obra terminada" width="367" height="255"><br>
+                  <span class="pie">Relaci&oacute;n de la gr&aacute;fica con la 
+                  arquitectura en la obra: la relaci&oacute;n de la luz - lineatura.</span><br>
+                  <br>
+                  <br>
+                  A partir de esta materia se aborda la obra de traves&iacute;a. 
+                  Cada alumno se hace cargo de la elaboraci&oacute;n de una tesela 
+                  para cubrir con otras, los muros de la obra. Son teselas de 
+                  aluminio construidas con cortes y pliegues. <br>
+                  <br>
+                  <img src="../../../imag/obras_ext/2000/teselas.jpg" alt="teselas" width="399" height="158"><br>
+                  <br>
+                  Esta tesela - celos&iacute;a cuida tanto su luz individual como 
+                  su virtud de recibir otra luz; el aluminio trae lo otro, el 
+                  color contiguo en el reflejo y el sol lejano en el brillo; se 
+                  trat&oacute; de una experiencia 1 a 1 de este pulso doble que 
+                  construye con lo que toca y tambi&eacute;n con el eco de lo 
+                  que no toca. <!-- InstanceEndEditable --></div>
+              </div>
+              <!-- end absolutely positioned scrollable area object -->
+              <p><span class="decorrido"> </span></p>
+            </div></td>
+        </tr>
+      </table></td>
+  </tr>
+</table>
+</body>
+<!-- InstanceEnd --></html>

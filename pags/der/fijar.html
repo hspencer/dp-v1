@@ -1,0 +1,182 @@
+<html><!-- InstanceBegin template="/Templates/pagina%20derecha%20scrolling.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Fijar</title>
+<!-- InstanceEndEditable --> 
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<style type="text/css">    
+#divUpControl{position:absolute; width:420; left:10; top:25; z-index:1; text-align: right} 
+#divDownControl{position:absolute; width:420; left:10; top:485; z-index:1; text-align: right} 
+#divContainer{position:absolute; width:400; height:410; overflow:hidden; top:50; left:25; clip:rect(0 400 410 0); visibility:visible} 
+#divContent{
+	position:absolute;
+	top:0;
+	left:0;
+	visibility: visible;
+} 
+
+</style>
+<script language="JavaScript">
+<!--
+function MM_displayStatusMsg(msgStr) { //v1.0
+  status=msgStr;
+  document.MM_returnValue = true;
+}
+//-->
+// begin absolutely positioned scrollable area object scripts 
+// Extension developed by David G. Miles 
+// Original Scrollable Area code developed by Thomas Brattli 
+function verifyCompatibleBrowser(){ 
+    this.ver=navigator.appVersion 
+    this.dom=document.getElementById?1:0 
+    this.ie5=(this.ver.indexOf("MSIE 5")>-1 && this.dom)?1:0; 
+    this.ie4=(document.all && !this.dom)?1:0; 
+    this.ns5=(this.dom && parseInt(this.ver) >= 5) ?1:0; 
+ 
+    this.ns4=(document.layers && !this.dom)?1:0; 
+    this.bw=(this.ie5 || this.ie4 || this.ns4 || this.ns5) 
+    return this 
+} 
+bw=new verifyCompatibleBrowser() 
+ 
+ 
+var speed=50 
+ 
+var loop, timer 
+ 
+function ConstructObject(obj,nest){ 
+    nest=(!nest) ? '':'document.'+nest+'.' 
+    this.el=bw.dom?document.getElementById(obj):bw.ie4?document.all[obj]:bw.ns4?eval(nest+'document.'+obj):0; 
+    this.css=bw.dom?document.getElementById(obj).style:bw.ie4?document.all[obj].style:bw.ns4?eval(nest+'document.'+obj):0; 
+    this.scrollHeight=bw.ns4?this.css.document.height:this.el.offsetHeight 
+    this.clipHeight=bw.ns4?this.css.clip.height:this.el.offsetHeight 
+    this.up=MoveAreaUp;this.down=MoveAreaDown; 
+    this.MoveArea=MoveArea; this.x; this.y; 
+    this.obj = obj + "Object" 
+    eval(this.obj + "=this") 
+    return this 
+} 
+function MoveArea(x,y){ 
+    this.x=x;this.y=y 
+    this.css.left=this.x 
+    this.css.top=this.y 
+} 
+ 
+function MoveAreaDown(move){ 
+	if(this.y>-this.scrollHeight+objContainer.clipHeight){ 
+    this.MoveArea(0,this.y-move) 
+    if(loop) setTimeout(this.obj+".down("+move+")",speed) 
+	} 
+} 
+function MoveAreaUp(move){ 
+	if(this.y<0){ 
+    this.MoveArea(0,this.y-move) 
+    if(loop) setTimeout(this.obj+".up("+move+")",speed) 
+	} 
+} 
+ 
+function PerformScroll(speed){ 
+	if(initialised){ 
+		loop=true; 
+		if(speed>0) objScroller.down(speed) 
+		else objScroller.up(speed) 
+	} 
+} 
+ 
+function CeaseScroll(){ 
+    loop=false 
+    if(timer) clearTimeout(timer) 
+} 
+var initialised; 
+function InitialiseScrollableArea(){ 
+    objContainer=new ConstructObject('divContainer') 
+    objScroller=new ConstructObject('divContent','divContainer') 
+    objScroller.MoveArea(0,0) 
+    objContainer.css.visibility='visible' 
+    initialised=true; 
+} 
+// end absolutely positioned scrollable area object scripts 
+
+</script>
+<link href="../../css/types.css" rel="stylesheet" type="text/css">
+<link href="../../css/html.css" rel="stylesheet" type="text/css">
+<!-- InstanceBeginEditable name="head" --><!-- InstanceEndEditable --> 
+<script language="JavaScript" type="text/JavaScript">
+<!--
+function MM_reloadPage(init) {  //reloads the window if Nav4 resized
+  if (init==true) with (navigator) {if ((appName=="Netscape")&&(parseInt(appVersion)==4)) {
+    document.MM_pgW=innerWidth; document.MM_pgH=innerHeight; onresize=MM_reloadPage; }}
+  else if (innerWidth!=document.MM_pgW || innerHeight!=document.MM_pgH) location.reload();
+}
+MM_reloadPage(true);
+//-->
+</script>
+<link href="../../css/html.css" rel="stylesheet" type="text/css">
+<link href="../../css/types.css" rel="stylesheet" type="text/css">
+</head>
+
+<body background="../../imag/back/Line-Diag%201.gif" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0" onLoad="InitialiseScrollableArea()">
+<table width="100%" height="100%" border="0" align="right" cellpadding="0" cellspacing="0">
+  <tr>
+    <td align="left" valign="top"><br>
+      <table width="450" height="500" border="0" cellpadding="25" cellspacing="0" bgcolor="#FFFFFF">
+        <tr> 
+          <td width="450" height="500" valign="top" bgcolor="#FFFFFF" class="TEXTOiconos"><div align="justify"> 
+              <p> 
+                <!-- begin absolutely positioned scrollable area object-->
+              </p>
+              <div id="divUpControl"> 
+                <div align="right"><a href="javascript:;" class="piered" onMouseOver="PerformScroll(-7)" onMouseOut="CeaseScroll()">[subir 
+                  texto]</a> </div>
+              </div>
+              <div id="divDownControl"> 
+                <div align="right"><a href="javascript:;" class="piered" onMouseOver="PerformScroll(7)" onMouseOut="CeaseScroll()">[bajar 
+                  texto]</a> </div>
+              </div>
+              <div id="divContainer" class="decorrido"> 
+                <div id="divContent"> <!-- InstanceBeginEditable name="EditRegion1" -->
+                  <p><span class="titulo">El sentido del fijar</span><br>
+                    <br>
+                    <br>
+                    El oficio gr&aacute;fico trae desde un origen un sentido de 
+                    fijaci&oacute;n, de construir lo no perecedero. Los antiguos 
+                    fijaban lo que deb&iacute;a trascender, lo que de alguna manera 
+                    se inscrib&iacute;a en el &aacute;mbito de lo eterno y se 
+                    constitu&iacute;a en la forma en que el hombre se pod&iacute;a 
+                    aproximar a los dioses y vencer su propia mortalidad. Fijar, 
+                    entendido as&iacute;, es construir la memoria de un pueblo. 
+                    Un cenotafio se inscribe directamente en esta tradici&oacute;n 
+                    de fijar donde lo que se persigue es construir algo que incida 
+                    en la memoria, cuidar la dimensi&oacute;n presente y permitirle 
+                    que nos toque, ya no como algo susceptible de diluirse en 
+                    el tiempo.</p>
+                  <p> No digo que este sentido de fijar sea exclusivo de la gr&aacute;fica, 
+                    sino que est&aacute; en el origen de todas las artes en general, 
+                    se trata de un primer modo en que el hombre accede a una dimensi&oacute;n 
+                    superior de su propia temporalidad y puede decir desde un 
+                    prevalecer, todo tiene ese sentido de fijaci&oacute;n que 
+                    prevalece, como la narraci&oacute;n de una cacer&iacute;a 
+                    pintada en los muros de una caverna, una vara tallada indicando 
+                    los d&iacute;as de luna llena, o estas mismas l&iacute;neas.</p>
+                  <p> La escritura fija lo dicho. Fija la palabra dicha. La invenci&oacute;n 
+                    de la escritura lleva esta voluntad al extremo de modular 
+                    y particionar el lenguaje a un n&uacute;mero finito de caracteres: 
+                    las letras como las unidades fon&eacute;ticas (es decir, una 
+                    invenci&oacute;n que se origina en la sonoridad de las palabras, 
+                    existen otras invenciones a partir de unidades de significado 
+                    que generan ideogramas, como el chino mandar&iacute;n, pero 
+                    nuestra tradici&oacute;n es desde la sonoridad). Sonoridad 
+                    para llegar a un irreductible: la letra, como el &aacute;tomo 
+                    del lenguaje occidental y arma un alfabeto con el m&iacute;nimo 
+                    de partes con un criterio de sintetizaci&oacute;n economicista.</p>
+                  <!-- InstanceEndEditable --></div>
+              </div>
+              <!-- end absolutely positioned scrollable area object -->
+              <p><span class="decorrido"> </span></p>
+            </div></td>
+        </tr>
+      </table></td>
+  </tr>
+</table>
+</body>
+<!-- InstanceEnd --></html>

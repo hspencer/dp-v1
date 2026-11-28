@@ -1,0 +1,1122 @@
+<html><!-- InstanceBegin template="/Templates/pagina derecha scrolling.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<!-- InstanceBeginEditable name="doctitle" --> 
+<title>Axis</title>
+<!-- InstanceEndEditable --> 
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<style type="text/css">    
+#divUpControl{position:absolute; width:420; left:10; top:25; z-index:1; text-align: right} 
+#divDownControl{position:absolute; width:420; left:10; top:485; z-index:1; text-align: right} 
+#divContainer{position:absolute; width:400; height:410; overflow:hidden; top:50; left:25; clip:rect(0 400 410 0); visibility:visible} 
+#divContent{
+	position:absolute;
+	top:0;
+	left:0;
+	visibility: visible;
+} 
+
+</style>
+<script language="JavaScript">
+<!--
+function MM_displayStatusMsg(msgStr) { //v1.0
+  status=msgStr;
+  document.MM_returnValue = true;
+}
+//-->
+// begin absolutely positioned scrollable area object scripts 
+// Extension developed by David G. Miles 
+// Original Scrollable Area code developed by Thomas Brattli 
+function verifyCompatibleBrowser(){ 
+    this.ver=navigator.appVersion 
+    this.dom=document.getElementById?1:0 
+    this.ie5=(this.ver.indexOf("MSIE 5")>-1 && this.dom)?1:0; 
+    this.ie4=(document.all && !this.dom)?1:0; 
+    this.ns5=(this.dom && parseInt(this.ver) >= 5) ?1:0; 
+ 
+    this.ns4=(document.layers && !this.dom)?1:0; 
+    this.bw=(this.ie5 || this.ie4 || this.ns4 || this.ns5) 
+    return this 
+} 
+bw=new verifyCompatibleBrowser() 
+ 
+ 
+var speed=50 
+ 
+var loop, timer 
+ 
+function ConstructObject(obj,nest){ 
+    nest=(!nest) ? '':'document.'+nest+'.' 
+    this.el=bw.dom?document.getElementById(obj):bw.ie4?document.all[obj]:bw.ns4?eval(nest+'document.'+obj):0; 
+    this.css=bw.dom?document.getElementById(obj).style:bw.ie4?document.all[obj].style:bw.ns4?eval(nest+'document.'+obj):0; 
+    this.scrollHeight=bw.ns4?this.css.document.height:this.el.offsetHeight 
+    this.clipHeight=bw.ns4?this.css.clip.height:this.el.offsetHeight 
+    this.up=MoveAreaUp;this.down=MoveAreaDown; 
+    this.MoveArea=MoveArea; this.x; this.y; 
+    this.obj = obj + "Object" 
+    eval(this.obj + "=this") 
+    return this 
+} 
+function MoveArea(x,y){ 
+    this.x=x;this.y=y 
+    this.css.left=this.x 
+    this.css.top=this.y 
+} 
+ 
+function MoveAreaDown(move){ 
+	if(this.y>-this.scrollHeight+objContainer.clipHeight){ 
+    this.MoveArea(0,this.y-move) 
+    if(loop) setTimeout(this.obj+".down("+move+")",speed) 
+	} 
+} 
+function MoveAreaUp(move){ 
+	if(this.y<0){ 
+    this.MoveArea(0,this.y-move) 
+    if(loop) setTimeout(this.obj+".up("+move+")",speed) 
+	} 
+} 
+ 
+function PerformScroll(speed){ 
+	if(initialised){ 
+		loop=true; 
+		if(speed>0) objScroller.down(speed) 
+		else objScroller.up(speed) 
+	} 
+} 
+ 
+function CeaseScroll(){ 
+    loop=false 
+    if(timer) clearTimeout(timer) 
+} 
+var initialised; 
+function InitialiseScrollableArea(){ 
+    objContainer=new ConstructObject('divContainer') 
+    objScroller=new ConstructObject('divContent','divContainer') 
+    objScroller.MoveArea(0,0) 
+    objContainer.css.visibility='visible' 
+    initialised=true; 
+} 
+// end absolutely positioned scrollable area object scripts 
+
+</script>
+<link href="../../../css/types.css" rel="stylesheet" type="text/css">
+<link href="../../../css/html.css" rel="stylesheet" type="text/css">
+<!-- InstanceBeginEditable name="head" --><!-- InstanceEndEditable --> 
+<script language="JavaScript" type="text/JavaScript">
+<!--
+function MM_reloadPage(init) {  //reloads the window if Nav4 resized
+  if (init==true) with (navigator) {if ((appName=="Netscape")&&(parseInt(appVersion)==4)) {
+    document.MM_pgW=innerWidth; document.MM_pgH=innerHeight; onresize=MM_reloadPage; }}
+  else if (innerWidth!=document.MM_pgW || innerHeight!=document.MM_pgH) location.reload();
+}
+MM_reloadPage(true);
+//-->
+</script>
+<link href="../../../css/html.css" rel="stylesheet" type="text/css">
+<link href="../../../css/types.css" rel="stylesheet" type="text/css">
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={autoplay:"on",unmuteOverlay:"hidden",splashScreen:false};</script>
+<script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+</head>
+
+<body background="../../../imag/back/Line-Diag%201.gif" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0" onLoad="InitialiseScrollableArea()">
+<table width="100%" height="100%" border="0" align="right" cellpadding="0" cellspacing="0">
+  <tr>
+    <td align="left" valign="top"><br>
+      <table width="450" height="500" border="0" cellpadding="25" cellspacing="0" bgcolor="#FFFFFF">
+        <tr> 
+          <td width="450" height="500" valign="top" bgcolor="#FFFFFF" class="TEXTOiconos"><div align="justify"> 
+              <p> 
+                <!-- begin absolutely positioned scrollable area object-->
+              </p>
+              <div id="divUpControl"> 
+                <div align="right"><a href="javascript:;" class="piered" onMouseOver="PerformScroll(-7)" onMouseOut="CeaseScroll()">[subir 
+                  texto]</a> </div>
+              </div>
+              <div id="divDownControl"> 
+                <div align="right"><a href="javascript:;" class="piered" onMouseOver="PerformScroll(7)" onMouseOut="CeaseScroll()">[bajar 
+                  texto]</a> </div>
+              </div>
+              <div id="divContainer" class="decorrido"> 
+                <div id="divContent"> <!-- InstanceBeginEditable name="EditRegion1" -->                  
+                  <div align="center"><span class="subtitulo">Axis<br>
+                    Mundae<br>
+                    <br>
+                    </span><span class="nav">{ &nbsp;123456789 &nbsp;}<br>
+                    .&Oslash;.<br>
+                  </span>                  
+                    <object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,29,0" width="400" height="400">
+                          <param name="movie" value="../../../imag/textos/los 9 simples.swf">
+                          <param name="quality" value="high">
+                          <embed src="../../../imag/textos/los 9 simples.swf" quality="high" pluginspage="http://www.macromedia.com/go/getflashplayer" type="application/x-shockwave-flash" width="400" height="400"></embed>
+                    </object>
+                  </div>
+<p align="center"><span class="subtitulo">.1.<br>
+                    </span>                      La Luz de lo Visible</p>
+                    <p align="center">El eje induce al cielo<br>
+                      a recogerle desde los hilos<br>
+                      alzando el salto que los partir&iacute;a en el sacrificio<br>
+                      y ser&aacute; devuelto &iacute;ntegro el cuerpo<br>
+                      luego del quiebre.<br>
+                    </p>
+                    <p align="center">Inicia S&iacute;<br>
+                      1 al 2</p>
+                    <p align="center">Puesto que el punto que inicia<br>
+                      ya dio sus alardes a la estrofa<br>
+                      y prima el valuarte<br>
+                      legi&oacute;n primitiva<br>
+                      dec&iacute;a de s&iacute;<br>
+                      el pasaje<br>
+                    </p>
+                    <p align="center">Mi<br>
+                      1 al 3</p>
+                    <p align="center">Entre nudo, trazo y tiro<br>
+                      neutra eterna que no desciende<br>
+                      hace cifra y deja al d&iacute;a<br>
+                      a su merced<br>
+                      si la hora<br>
+                      place.<br>
+                    </p>
+                    <p align="center">Hey !!<br>
+                      1 al 4</p>
+                    <p align="center">Un brinco estrecha la distancia<br>
+                      si aviso decomisa la conciencia<br>
+                      el orden dinamiza<br>
+                      estira y prolonga<br>
+                      sin cesar.<br>
+                    </p>
+                    <p align="center">Quiz&aacute; Su<br>
+                      1 al 5</p>
+                    <p align="center">Le liga una rueda enrahecida<br>
+                      una cinta que no deja<br>
+                      de tener un s&iacute;mil<br>
+                      parecido a su contrario<br>
+                      en el arribo<br>
+                    </p>
+                    <p align="center">Tal Fue Que<br>
+                      1 al 6</p>
+                    <p align="center">Cuando suma paralela y lineatura<br>
+                      el ed&eacute;n deja el r&iacute;o en las cruzadas<br>
+                      este s&iacute;<br>
+                      este no<br>
+                      de una realidad<br>
+                      amenazante<br>
+                    </p>
+                    <p align="center">El Arbol<br>
+                      1 al 7</p>
+                    <p align="center">Uno punto y todo<br>
+                      alimenta y recoge de la siembra<br>
+                      la ra&iacute;z de un fruto dulce<br>
+                      que en la boca<br>
+                      deshace el ansia<br>
+                      indispensable<br>
+                    </p>
+                    <p align="center">Verdad<br>
+                      1 al 8</p>
+                    <p align="center">Cada lazo enciende<br>
+                      el sucesivo acontecer<br>
+                      la &iacute;ndole consiente<br>
+                      al bienvenido<br>
+                      que ciego se debate<br>
+                      adentro<br>
+                      del enjambre<br>
+                    </p>
+                    <p align="center">El Porvenir<br>
+                      1 al 9</p>
+                    <p align="center">Cantidades iban solas<br>
+                      deleitando a alg&uacute;n lector<br>
+                      que va saltando<br>
+                      del ap&eacute;ndice a la notaci&oacute;n<br>
+                      y viceversa<br>
+                      al colof&oacute;n</p>
+                    <p align="center">&nbsp;</p>
+                    <p align="center"><span class="subtitulo">.2.</span><br>
+                      El N&uacute;mero Uno<br>
+                    </p>
+                    <p align="center">La sortida<br>
+                      el genocidio del &aacute;rbol y la identidad<br>
+                      el Stilo Nuovo<br>
+                      el pedido y la complacencia<br>
+                      la soledad<br>
+                      y la casa nueva<br>
+                    </p>
+                    <p align="center">Y En Tris<br>
+                      2 al 1</p>
+                    <p align="center">Mientras hoy la luz retiene<br>
+                      amanece en la memoria<br>
+                      lo que era un precedente<br>
+                      y el sue&ntilde;o<br>
+                      ven&iacute;a de la tarde<br>
+                    </p>
+                    <p align="center">Se Da<br>
+                      2 al 3</p>
+                    <p align="center">Lo m&aacute;s entra&ntilde;able era ir<br>
+                      de uno al otro lado<br>
+                      comprendiendo<br>
+                      que la media luna llena todo<br>
+                      y la noche<br>
+                      esclarece.<br>
+                    </p>
+                    <p align="center">Decae<br>
+                      2 al 4</p>
+                    <p align="center">En el prisma se trasluce<br>
+                      la sagrada intimidad<br>
+                      del paso a paso<br>
+                      y el que sabe andar<br>
+                      persiste.<br>
+                    </p>
+                    <p align="center">De<br>
+                      2 al 5</p>
+                    <p align="center">El signo que al p&aacute;rrafo ilumina<br>
+                      advierte que alguno<br>
+                      curs&oacute; de soslayo<br>
+                      perfil por perfil<br>
+                      la osad&iacute;a<br>
+                      del viento.<br>
+                    </p>
+                    <p align="center">La Ruta Si<br>
+                      2 al 6</p>
+                    <p align="center">Que ver que imagina<br>
+                      verdear el paseo<br>
+                      tomarle la mano<br>
+                      y llevar a la historia<br>
+                      el golpe<br>
+                      la fuerza y las paces.<br>
+                    </p>
+                    <p align="center">Volvi&oacute;<br>
+                      2 al 7</p>
+                    <p align="center">La ruta instruye al caminante<br>
+                      y emancipa su fervor<br>
+                      abriendo puertas<br>
+                      y velando<br>
+                      en el umbral<br>
+                      su parsimonia.<br>
+                    </p>
+                    <p align="center">No Sea<br>
+                      2 al 8</p>
+                    <p align="center">Parec&iacute;a encontrar un alta voz<br>
+                      el retiro que lo lleva<br>
+                      en el instante<br>
+                      a dejar la boca muda<br>
+                      y quieta<br>
+                      el arma.<br>
+                    </p>
+                    <p align="center">&Eacute;l<br>
+                      2 al 9</p>
+                    <p align="center">En el cinto le&iacute;a<br>
+                      la feliz culminaci&oacute;n<br>
+                      que hubo partido<br>
+                      en la inicial discriminada<br>
+                      y sigue en sus remansos<br>
+                      el amante<br>
+                      que conduce.</p>
+                    <p align="center">&nbsp;</p>
+                    <p align="center"><span class="subtitulo">.3.<br>
+                    </span>                      La Oda del Orden<br>
+                    </p>
+                    <p align="center">Estado as&iacute; se reconforta<br>
+                      y lo que es secreto deja de serlo<br>
+                      abre la luz<br>
+                      y las atemporalidades.<br>
+                    </p>
+                    <p align="center">Y a La<br>
+                      3 al 1</p>
+                    <p align="center">El soplo del cielo<br>
+                      difund&iacute;a las causas<br>
+                      del caso crucial<br>
+                      uno fuerte<br>
+                      y el d&eacute;bil<br>
+                      receptor.<br>
+                    </p>
+                    <p align="center">S&oacute;lo<br>
+                      3 al 2</p>
+                    <p align="center">Trazado del &aacute;ngel que descubre<br>
+                      un alero en un recodo<br>
+                      cerca de la vida<br>
+                      que mortal<br>
+                      perece.<br>
+                    </p>
+                    <p align="center">O Qu&eacute;<br>
+                      3 al 4</p>
+                    <p align="center">En la cual ella entrega<br>
+                      hace y contempla<br>
+                      el d&iacute;a culminado<br>
+                      entre la dicha<br>
+                      y el pasmo<br>
+                      capital.<br>
+                    </p>
+                    <p align="center">Mar Por<br>
+                      3 al 5</p>
+                    <p align="center">El paso sucesivo y anhelante<br>
+                      en cada premisa<br>
+                      el mundo pacifica<br>
+                      la regi&oacute;n en que se yace<br>
+                      como un cardo<br>
+                      persistente.<br>
+                    </p>
+                    <p align="center">Las M&aacute;s<br>
+                      3 al 6</p>
+                    <p align="center">Pareciera que al ojo<br>
+                      se vinieran todos juntos<br>
+                      los que extreman<br>
+                      y los m&aacute;s &iacute;ntimos<br>
+                      los centros<br>
+                      y sus lazos.<br>
+                    </p>
+                    <p align="center">Digo<br>
+                      3 al 7</p>
+                    <p align="center">Por vialidad el grandor<br>
+                      que al menos especula<br>
+                      fascina<br>
+                      hasta que el llanto<br>
+                      hace del &eacute;xtasis<br>
+                      un conglomerado.<br>
+                    </p>
+                    <p align="center">Alz&oacute;se<br>
+                      3 al 8</p>
+                    <p align="center">Ellos partieron en las median&iacute;as<br>
+                      donde no hab&iacute;a retensi&oacute;n<br>
+                      y lo inanimado<br>
+                      aparec&iacute;a<br>
+                      y desaparec&iacute;a<br>
+                      aqu&iacute; y all&aacute;.<br>
+                    </p>
+                    <p align="center">Abre &Oacute;<br>
+                      3 al 9</p>
+                    <p align="center">Los vastos tramos y las minucias<br>
+                      como animales encaramados<br>
+                      lejos del sitio<br>
+                      del nacimiento<br>
+                      que aqu&iacute;<br>
+                      se olvida.</p>
+                    <p align="center">&nbsp;</p>
+                    <p align="center"><span class="subtitulo">.4.<br>
+                    </span>                      Las Partes del Cuerpo<br>
+                    </p>
+                    <p align="center">&iquest;Qu&eacute; deja de hacerse?<br>
+                      ...<br>
+                      adeus mes creaturas<br>
+                      mis individuos<br>
+                      jam&aacute;s lo comprendido<br>
+                      levant&oacute; el ancla<br>
+                      de las virtudes.<br>
+                    </p>
+                    <p align="center">La Edad<br>
+                      4 al 1</p>
+                    <p align="center">El tenor del enjambre<br>
+                      conduce a una sola<br>
+                      a ser reina<br>
+                      y a tomar de las otras<br>
+                      la flor<br>
+                      que en la vida<br>
+                      se da<br>
+                      por doquier.<br>
+                    </p>
+                    <p align="center">El Axioma Que<br>
+                      4 al 2</p>
+                    <p align="center">Da la idea que uno ronda<br>
+                      entre las zarzas<br>
+                      y divisa un horizonte<br>
+                      que no cesa<br>
+                      de causar<br>
+                      alejamientos.<br>
+                    </p>
+                    <p align="center">Virtus<br>
+                      4 al 3</p>
+                    <p align="center">Todo por verle apareciendo<br>
+                      de una vez y para siempre<br>
+                      qued&aacute;ndose y aliviando<br>
+                      la espera<br>
+                      que promete<br>
+                      la esperanza.<br>
+                    </p>
+                    <p align="center">El Eje<br>
+                      4 al 5</p>
+                    <p align="center">Luz que agudiza las l&iacute;neas del roble<br>
+                      que rinde homenaje a la sombra<br>
+                      y paciente las tintas<br>
+                      reinciden<br>
+                      de nuevo.<br>
+                    </p>
+                    <p align="center">O No<br>
+                      4 al 6</p>
+                    <p align="center">A su vez ella fuera de s&iacute;<br>
+                      cantaba y se iba<br>
+                      delgada y silente<br>
+                      tomando<br>
+                      aqu&iacute; y all&aacute;<br>
+                      las flores pintadas<br>
+                      por m&iacute;.<br>
+                    </p>
+                    <p align="center">Devino<br>
+                      4 al 7</p>
+                    <p align="center">Ellos saben rodear las estancias<br>
+                      eterna bondad del gent&iacute;o<br>
+                      era el genio que lo levantaba<br>
+                      al seno aparente<br>
+                      de su<br>
+                      juventud.<br>
+                    </p>
+                    <p align="center">O las Alas<br>
+                      4 al 8</p>
+                    <p align="center">Quiz&aacute; todo perd&iacute;a su parte<br>
+                      un santo tendi&oacute;<br>
+                      su camino a mis pies<br>
+                      besando los suelos<br>
+                      que hab&iacute;an abierto<br>
+                      el sendero<br>
+                      del orbe.<br>
+                    </p>
+                    <p align="center">Por Uno<br>
+                      4 al 9</p>
+                    <p align="center">El hogar tardar&iacute;a<br>
+                      en hacerse la casa<br>
+                      las fuerzas que adentro<br>
+                      alzaban el fuego<br>
+                      vest&iacute;an la escena<br>
+                      de dulce<br>
+                      promesa.</p>
+                    <p align="center">&nbsp;</p>
+                    <p align="center"><span class="subtitulo">.5.<br>
+                    </span>                      El Oscuro Mar<br>
+                    </p>
+                    <p align="center">Todo profano<br>
+                      mortal prudencia<br>
+                      la supresi&oacute;n dignificada<br>
+                      y el nuevo auxilio sirviendo al mundo<br>
+                      sin pleites&iacute;as.<br>
+                    </p>
+                    <p align="center">Entre<br>
+                      5 al 1</p>
+                    <p align="center">Le enviar&iacute;a en su senda<br>
+                      llevar la encomienda<br>
+                      la casa que funda<br>
+                      el acta del pueblo<br>
+                      y la nueva bandera<br>
+                    </p>
+                    <p align="center">Al Hall<br>
+                      5 al 2</p>
+                    <p align="center">Al doble del r&iacute;o<br>
+                      cruzaban las barcas<br>
+                      y andaban silentes<br>
+                      las lobas<br>
+                      los ni&ntilde;os<br>
+                      y un <br>
+                      astro.<br>
+                    </p>
+                    <p align="center">Sin la Ciudad<br>
+                      5 al 3</p>
+                    <p align="center">Este mismo remanso<br>
+                      en el lado que el codo indicaba<br>
+                      principio<br>
+                      final<br>
+                      y entre<br>
+                      medio.<br>
+                    </p>
+                    <p align="center">Si Hace<br>
+                      5 al 4</p>
+                    <p align="center">El mazo en la mano<br>
+                      reg&iacute;a las suertes<br>
+                      y el grupo que daba<br>
+                      suspensa<br>
+                      en la suma<br>
+                      acertaba.<br>
+                    </p>
+                    <p align="center">E Impide<br>
+                      5 al 6</p>
+                    <p align="center">Pero hab&iacute;a m&aacute;s que nada<br>
+                      uno o dos<br>
+                      que coincid&iacute;an<br>
+                      sin tocarse<br>
+                      y gozar<br>
+                      en la mira<br>
+                      elegancias.<br>
+                    </p>
+                    <p align="center">Sin Ir<br>
+                      5 al 7</p>
+                    <p align="center">Extrav&iacute;o<br>
+                      que pierde en el hilo<br>
+                      la piedra que hac&iacute;a el suceso<br>
+                      y en las cuentas<br>
+                      sembraron hast&iacute;o<br>
+                      y olvido<br>
+                      de s&iacute;.<br>
+                    </p>
+                    <p align="center">Para S&iacute;<br>
+                      5 al 8</p>
+                    <p align="center">Centrado en la fila que ordena<br>
+                      distancia prudente<br>
+                      uno el otro<br>
+                      el hombro<br>
+                      tend&iacute;a la mano<br>
+                      al fiel<br>
+                      precedente.</p>
+                    <p align="center">Ve Y<br>
+                      5 al 9</p>
+                    <p align="center">No fue tiempo el instante<br>
+                      ni marcar d&iacute;a a d&iacute;a<br>
+                      el resto que falta<br>
+                      y hacer del entero<br>
+                      congruente<br>
+                      paciencia<br>
+                      infinita.</p>
+                    <p align="center">&nbsp;</p>
+                    <p align="center"><span class="subtitulo">.6.<br>
+                    </span>                      El Instante Infinito<br>
+                    </p>
+                    <p align="center">No hay m&aacute;s urgencia<br>
+                      ese misterio detuvo el tiempo y lo extendi&oacute;<br>
+                      dej&oacute; regir la integridad<br>
+                      restituyendo lo que quebrado<br>
+                      en ascuas quedas</p>
+                    <p align="center">mud&oacute; su boca.<br>
+                    </p>
+                    <p align="center">Llam&oacute;<br>
+                      6 al 1</p>
+                    <p align="center">Un dios debe haber<br>
+                      en el sitio que falta<br>
+                      y no puede tenerse<br>
+                      ni asirse de veras<br>
+                      salvo que en uno<br>
+                      piedad<br>
+                      quite el sable.<br>
+                    </p>
+                    <p align="center">Como Si<br>
+                      6 al 2</p>
+                    <p align="center">C&oacute;mo estas cifras<br>
+                      todo lo hablan<br>
+                      sin que lo digan<br>
+                      y visten las aguas<br>
+                      como un remar<br>
+                      las naves<br>
+                      solas.<br>
+                    </p>
+                    <p align="center">Enmudeci&oacute;<br>
+                      6 al 3</p>
+                    <p align="center">Si as&iacute; se pertenece<br>
+                      a la instancia a que se llega<br>
+                      y se ama a quien reside<br>
+                      si all&aacute;<br>
+                      nos dirigi&eacute;semos<br>
+                      sin pausa<br>
+                      cesar&iacute;a.<br>
+                    </p>
+                    <p align="center">&iquest;Sabe?<br>
+                      6 al 4</p>
+                    <p align="center">Fuera de qu&eacute;<br>
+                      si adentro estaba bien<br>
+                      la recompensa<br>
+                      la estad&iacute;a<br>
+                      en medio <br>
+                      de un<br>
+                      sin par<br>
+                    </p>
+                    <p align="center">A<br>
+                      6 al 5</p>
+                    <p align="center">El mejor y el menor<br>
+                      gracia encima<br>
+                    &eacute;se toma<br>
+                      lo redacta<br>
+                      y crece en demas&iacute;a<br>
+                      como un triste<br>
+                      cardenal.<br>
+                    </p>
+                    <p align="center">Todo su Extremo<br>
+                      6 al 7</p>
+                    <p align="center">Sin astucia no sucumbe<br>
+                      doquier le hila<br>
+                      sin traba<br>
+                      el tinglado<br>
+                      que rige virtud<br>
+                      y verdades.<br>
+                    </p>
+                    <p align="center">(...)<br>
+                      6 al 8</p>
+                    <p align="center">Devuelve retoma<br>
+                      e integra<br>
+                      el mar que all&iacute; adentro<br>
+                      supone que haya<br>
+                      un nuevo pa&iacute;s<br>
+                      por delante.<br>
+                    </p>
+                    <p align="center">M&aacute;s Todo<br>
+                      6 al 9</p>
+                    <p align="center">Pues que avista<br>
+                      cercano o lejos<br>
+                      casi un s&iacute;mil de s&iacute;<br>
+                      que va deleitando<br>
+                      al fuero que luce<br>
+                      su cara<br>
+                      evidente.</p>
+                    <p align="center">&nbsp;</p>
+                    <p align="center"><span class="subtitulo">.7.<br>
+                    </span>                      La Mano del Mundo<br>
+                    </p>
+                    <p align="center">Y se detuvo en la sustancia<br>
+                      cuando el aire dej&oacute; despiertas<br>
+                      a las bellezas sin sus bondades<br>
+                      sin sus piedades eran no m&aacute;s<br>
+                      que una apariencia.<br>
+                    </p>
+                    <p align="center">Ir En<br>
+                      7 al 1</p>
+                    <p align="center">Que cuando va<br>
+                      viene presto dejando<br>
+                      un sitio y su huella<br>
+                      y sin despedirse<br>
+                      nos dice su adi&oacute;s<br>
+                      y su marca perdura<br>
+                      en la<br>
+                      era.<br>
+                    </p>
+                    <p align="center">Buh !<br>
+                      7 &nbsp;al 2</p>
+                    <p align="center">Este tiempo que gasta<br>
+                      y deshace los d&iacute;as que el sol<br>
+                      ya no muestra<br>
+                      no finge ni muda<br>
+                      sino que contempla<br>
+                      las cosas<br>
+                      sin que se den<br>
+                      por vencidas.<br>
+                    </p>
+                    <p align="center">Que Fin<br>
+                      7 al 3</p>
+                    <p align="center">Este rezo por flujo<br>
+                      que vierte<br>
+                      cadena en cadena<br>
+                      el orden que no ha de vencer<br>
+                      reverdece<br>
+                      en la siega<br>
+                      el secano.<br>
+                    </p>
+                    <p align="center">Cual<br>
+                      7 al 4</p>
+                    <p align="center">Punto aparte<br>
+                      jam&aacute;s deja fuera<br>
+                      el don que condice al entuerto<br>
+                      y trenza las ubres<br>
+                      que dan a las cr&iacute;as<br>
+                      prestancia.<br>
+                    </p>
+                    <p align="center">Su<br>
+                      7 al 5</p>
+                    <p align="center">Valga el esfuerzo<br>
+                      la flor que en la mano<br>
+                      se pierde<br>
+                      deambula sin traba<br>
+                      quien rige en la siembra<br>
+                      su fe<br>
+                      puesta a punto.<br>
+                    </p>
+                    <p align="center">Bella No<br>
+                      7 al 6</p>
+                    <p align="center">Y reincide de nuevo<br>
+                      sin culpa que espante<br>
+                      en la rama que gusta<br>
+                      tener ese fruto<br>
+                      que pronto<br>
+                      deshace<br>
+                      el aliento.<br>
+                    </p>
+                    <p align="center">Veladuras<br>
+                      7 al 8</p>
+                    <p align="center">En el d&iacute;a perfecto<br>
+                      hu&iacute;da descanso<br>
+                      y su siesta<br>
+                      ni bien ni malvado<br>
+                      aquel y este otro<br>
+                      reside el sentido<br>
+                      en el plan<br>
+                      consiguiente.<br>
+                    </p>
+                    <p align="center">Y<br>
+                      7 al 9</p>
+                    <p align="center">La vera que todo<br>
+                      atiende y recuerda<br>
+                      el alero que guarda<br>
+                      a quien sale fuera<br>
+                      el &eacute;ter que cunde<br>
+                      en el cese<br>
+                      detiene<br>
+                      el fraseo.</p>
+                    <p align="center">&nbsp;</p>
+                    <p align="center"><span class="subtitulo">.8.<br>
+                    </span>                      El Espejo<br>
+                    </p>
+                    <p align="center">Fuera de dios<br>
+                      obra maestra<br>
+                      se transmutaba lo claro en nulo<br>
+                      y en la piedra estaba fr&iacute;a la sangre<br>
+                      y cuando le hubo visto<br>
+                      tierra naci&oacute;.<br>
+                    </p>
+                    <p align="center">Arista<br>
+                      8 al 1</p>
+                    <p align="center">Pernocta su noche<br>
+                      y desierto amanece<br>
+                      si todo recobra<br>
+                      la nada que pierde<br>
+                      e ingresa a la faz<br>
+                      que hace frente<br>
+                      a las loas.<br>
+                    </p>
+                    <p align="center">Temo Por<br>
+                      8 al 2</p>
+                    <p align="center">Si al cabo y a tientas<br>
+                      el uno que viene<br>
+                      que falta y no est&aacute;<br>
+                      aparece tras algo<br>
+                      que hizo<br>
+                      que el pie anunciara<br>
+                      si acaso<br>
+                      deceso.<br>
+                    </p>
+                    <p align="center">Capital<br>
+                      8 al 3</p>
+                    <p align="center">Esperar no debiese ninguno<br>
+                      la puerta reabre<br>
+                      el discurso<br>
+                      y la voz que cansina<br>
+                      incitaba<br>
+                      fijaba el umbral<br>
+                      de la dicha<br>
+                      infinita.<br>
+                    </p>
+                    <p align="center">Usted<br>
+                      8 al 4</p>
+                    <p align="center">Una peque&ntilde;a gracia<br>
+                      observada y bebida<br>
+                      con &aacute;gil pasi&oacute;n reluciente<br>
+                      verti&oacute; palmo a palmo<br>
+                      del fruto silvestre<br>
+                      el yugo<br>
+                      trucado.<br>
+                    </p>
+                    <p align="center">Ninguno Fue<br>
+                      8 al 5</p>
+                    <p align="center">Es pues ya suficiente<br>
+                      mi paz mi terror<br>
+                      mi silencio<br>
+                      que oye del mundo<br>
+                      las teas latentes<br>
+                      que dicen<br>
+                      que<br>
+                      s&iacute;.<br>
+                    </p>
+                    <p align="center">Piedad<br>
+                      8 al 6</p>
+                    <p align="center">El mar imposible<br>
+                      ola y ola<br>
+                      decanta<br>
+                      preciosas las lenguas<br>
+                      que miden la escuadra<br>
+                      tajante y tunante<br>
+                      ahora que ya<br>
+                      me convence.<br>
+                    </p>
+                    <p align="center">Di&oacute;<br>
+                      8 al 7</p>
+                    <p align="center">El factor que acompa&ntilde;a<br>
+                      brutal caminata<br>
+                      pide a ello<br>
+                      lo a&uacute;n sin que sepa<br>
+                      ese mosto que guarda<br>
+                      en s&iacute;<br>
+                      pura esencia.<br>
+                    </p>
+                    <p align="center">La Creaci&oacute;n<br>
+                      8 al 9</p>
+                    <p align="center">Ni primera o real<br>
+                      tenga en tanto<br>
+                      ni tard&iacute;a evidencia<br>
+                      inflamable quebranto<br>
+                      vienes t&uacute; a pedir<br>
+                      un receso<br>
+                      que culpe al lector<br>
+                      de saltar en sucesos.</p>
+                    <p align="center">&nbsp;</p>
+                    <p align="center"><span class="subtitulo">.9.<br>
+                    </span>                      El Di&aacute;logo de las Criaturas<br>
+                    </p>
+                    <p align="center">Viene diciendo pretos en negros<br>
+                      una secuencia<br>
+                      boca que mueva<br>
+                      nunca despierta</p>
+                    <p align="center">aldab&aacute;n<br>
+                      gerano dos tres.<br>
+                    </p>
+                    <p align="center">Uno de Nuevo<br>
+                      9 al 1</p>
+                    <p align="center">Turno sigue<br>
+                      y vuelta uno<br>
+                      habla de s&iacute; y comunica<br>
+                      escena y rostro<br>
+                      en el decurso<br>
+                      irrepetible.<br>
+                    </p>
+                    <p align="center">Sea Que<br>
+                      9 al 2</p>
+                    <p align="center">Dice el mensaje<br>
+                      plegar el vientre<br>
+                      correr la suerte en buena hora<br>
+                      y salvas saludan<br>
+                      solaz<br>
+                      la omisi&oacute;n.<br>
+                    </p>
+                    <p align="center">Si<br>
+                      9 al 3</p>
+                    <p align="center">Trina doble<br>
+                      quien d&oacute;cil place<br>
+                      en crear las durmientes<br>
+                      del vilo en el celo<br>
+                      cuando en la vista<br>
+                      al par electo<br>
+                      suyo<br>
+                      lo hace.<br>
+                    </p>
+                    <p align="center">&iquest;C&oacute;mo?<br>
+                      9 al 4</p>
+                    <p align="center">De un rictus<br>
+                      tener por cierto<br>
+                      ser balanceado<br>
+                      irrevocable tempranamente<br>
+                      o al<br>
+                      finiquito.<br>
+                    </p>
+                    <p align="center">Algo<br>
+                      9 al 5</p>
+                    <p align="center">Si lenta duda<br>
+                      el dial que signa<br>
+                      y marca un calce<br>
+                      hay algo fuera<br>
+                      semi maestro<br>
+                      jugado<br>
+                      e ido.<br>
+                    </p>
+                    <p align="center">No<br>
+                      9 al 6</p>
+                    <p align="center">Tendida y docta<br>
+                      la caravana<br>
+                      cruzar presiente<br>
+                      el tramo aldaba<br>
+                      y conectivas de lo dispar<br>
+                      llamar sentido<br>
+                      a lo discreto.<br>
+                    </p>
+                    <p align="center">Zas<br>
+                      9 al 7</p>
+                    <p align="center">Ideal maestro<br>
+                      el numeral<br>
+                      que convierte al juego<br>
+                      en la regi&oacute;n de las suertes nuevas<br>
+                      que m&iacute;o el ausente<br>
+                      y suyo el que toma<br>
+                      por diestro.<br>
+                    </p>
+                    <p align="center">All&aacute;<br>
+                      9 al 8</p>
+                    <p align="center">&Iacute;ndice electo<br>
+                      compaginarse las hojas solas<br>
+                      se solicita<br>
+                      de quien comanda<br>
+                      la vocaci&oacute;n<br>
+                      que infinita vence<br>
+                      sin que<br>
+                      perezca.<br>
+                    </p>
+                    <p align="center">.&Oslash;.<br>
+                      Fuera del Eter<br>
+                    </p>
+                    <p align="center">no caduca el t&eacute;rmino<br>
+                      y nos acompa&ntilde;a en su dilaci&oacute;n eterna<br>
+                      que la memoria alimenta como &nbsp;el horizonte.<br>
+                      El par&eacute;ntesis &nbsp;cierra su llave a los sucesos <br>
+                      que por un instante se dejaron ver <br>
+                      al un&iacute;sono.</p>
+                    <p align="center">{ &nbsp;123456789 &nbsp;}</p>
+                    <p align="center">&nbsp;</p>
+                    <p align="center">&hellip;<br>
+                      <span class="subtitulo">Los 9, le&iacute;dos como personajes</span></p>
+                    <p align="center">.1.<br>
+                      El Fiel Testigo</p>
+                    <p align="center">quien atiende paso a paso<br>
+                      la fe<br>
+                      que da su testimonio</p>
+                    <p align="center">en &eacute;l la verdad<br>
+                      hoy cesa su temblar<br>
+                      reposa<br>
+                      y esclarece los sucesos<br>
+                      tanto que<br>
+                      lo ciego<br>
+                      se hace claro.<br>
+                    </p>
+                    <p align="center">.2.<br>
+                      El Pensador Cabal</p>
+                    <p align="center">si liga<br>
+                      hace al todo<br>
+                      unificarse</p>
+                    <p align="center">portador de la cifra<br>
+                      que re&uacute;ne<br>
+                      en el estrado</p>
+                    <p align="center">recoge y guarda ah&iacute;<br>
+                      en el cantar<br>
+                      al hacedor.<br>
+                    </p>
+                    <p align="center">.3.<br>
+                      El Orfebre de Siempre</p>
+                    <p align="center">de lo disperso toma de aqu&iacute;<br>
+                      all&aacute; tambi&eacute;n lo distra&iacute;do</p>
+                    <p align="center">la joya luce<br>
+                      clar&iacute;n celebra<br>
+                      compuesto entonces</p>
+                    <p align="center">pura mano<br>
+                      comp&oacute;n lo hallado<br>
+                      en lo disperso</p>
+                    <p align="center">y la &oacute;pera queda<br>
+                      en divina ordenanza.<br>
+                    </p>
+                    <p align="center">.4.<br>
+                      El Restaurador Imprescindible</p>
+                    <p align="center">se pide que imponga<br>
+                      salud<br>
+                      y juvencia lozana</p>
+                    <p align="center">as&iacute; sea<br>
+                      a s&iacute; mismo</p>
+                    <p align="center">el pedido revive al cuerpo<br>
+                      vital abrazo<br>
+                      que cura al falto</p>
+                    <p align="center">pues<br>
+                      vela que cada regi&oacute;n<br>
+                      sea encienda<br>
+                      se quede en su juicio<br>
+                      y sanada<br>
+                      lo sea.<br>
+                    </p>
+                    <p align="center">.5.<br>
+                      El Menudo Ling&uuml;ista</p>
+                    <p align="center">cu&aacute;nta lengua distinta<br>
+                      decir desconoce<br>
+                      y en ra&iacute;z su sentido<br>
+                      esclarece en la niebla<br>
+                      que sin m&aacute;s dilucida<br>
+                      y distingue en lo ignoto<br>
+                      a los astros haciendo la luz<br>
+                      en las mismas marismas<br>
+                      que hoy<br>
+                      se disipan.<br>
+                    </p>
+                    <p align="center">.6.<br>
+                      El Novel Poeta</p>
+                    <p align="center">en la voz que divisa<br>
+                      el momento perfecto<br>
+                      un tiempo que nutre<br>
+                      palabra y andado reluce</p>
+                    <p align="center">&iquest;a qui&eacute;n le dice<br>
+                      si es &eacute;l?</p>
+                    <p align="center">un fugaz tenle todo<br>
+                      y poquito.<br>
+                    </p>
+                    <p align="center">.7.<br>
+                      El Sembrador Calzado</p>
+                    <p align="center">ese extremo que toma<br>
+                      del nido preciado<br>
+                      el fruto mas digno<br>
+                      y semillas dispersas<br>
+                      en el surco labrado</p>
+                    <p align="center">queda siembra en las tierras<br>
+                      augurio paciente<br>
+                      y crecidas<br>
+                      en flor.<br>
+                    </p>
+                    <p align="center">.8.<br>
+                      El Relator de S&iacute;</p>
+                    <p align="center">est&aacute; quien se mira y se ve<br>
+                      est&aacute; el que se ve y reconoce</p>
+                    <p align="center">ah&iacute; est&aacute; si mismo<br>
+                      diciendo al cronista<br>
+                      relato en el hecho<br>
+                      la vista en el frente</p>
+                    <p align="center">y lo habiendo a su espalda<br>
+                      viviendo.</p>
+                    <p align="center">&nbsp;</p>
+                    <p align="center">.9.<br>
+                      El Regidor de Palabra</p>
+                    <p align="center">el que rige y legisla<br>
+                      a las hordas inermes<br>
+                      y advierte presencias<br>
+                      quien sea<br>
+                      que &eacute;l<br>
+                      se dignase</p>
+                    <p align="center">o palabra real<br>
+                      del registro</p>
+                    <p align="center">y as&iacute; vive y convive<br>
+                      el mayor y el menor<br>
+                      y mi misma persona.<br>
+                    </p>
+                    <p align="center">.&Oslash;.<br>
+                      Nadie Si Cabe</p>
+                    <p align="center">lapsus<br>
+                    &hellip;<br>
+                      ud. sabe</p>
+                    <p align="center">la dolencia que aguarda<br>
+                      la llamada enllamarada</p>
+                    <p align="center">estaba &eacute;l y su dedicaci&oacute;n<br>
+                      la numeralia y el contador</p>
+                    <p align="center">el d&aacute;ndose cuenta<br>
+                      de lo acontecido</p>
+                    <p align="center">la noche buena<br>
+                      que le acompa&ntilde;a<br>
+                      antes de amarse.</p>
+                    <p align="center">&nbsp;</p>
+                    <p align="center">&nbsp;......................................................................</p>
+                    <p align="justify">.1.<br>
+                      <span class="subtitulo">El Universo</span></p>
+                    <p align="justify">Construimos un universo del 1 al 9, m&aacute;s el 0; entendemos que esto es una restricci&oacute;n; sino como; por ejemplo, necesitamos un campo finito, atrapable para tejer a partir de &eacute;l las relaciones que nos posibiliten una comprensi&oacute;n del infinito. A ello llamamos el quantum del 9 pues nos interesa la no repetici&oacute;n, esto es La Oda del Orden, la restricci&oacute;n nos da el orden y el campo de juego.<br>
+                    </p>
+                    <p align="justify">.2.<br>
+                      <span class="subtitulo">El Entremedio</span></p>
+                    <p align="justify">La poes&iacute;a requiere el v&iacute;nculo entre los versos, as&iacute; como en la phal&egrave;ne las conectivas re&uacute;nen a las palabras; se ha hecho que entre verso y verso (n&uacute;mero y n&uacute;mero) se ha dibujado otro verso que conmemore ese instante del transcurso, por eso Instante Infinito.<br>
+                    </p>
+                    <p align="justify">.3.<br>
+                      <span class="subtitulo">La Disyunci&oacute;n</span></p>
+                    <p align="justify">Tipogr&aacute;ficamente tambi&eacute;n hay una estancia, diremos instancia, pues con estos 9 m&aacute;s 0 d&iacute;gitos podemos construir un infinito. El n&uacute;mero Uno es esta unidad; las probabilidades entre ellos juegan a las mismas relaciones que en nuestros conectores. El poema brinca connaturalmente de un natural a otro.<br>
+                    </p>
+                    <p align="justify">.4.<br>
+                      <span class="subtitulo">El Desconocido</span></p>
+                    <p align="justify">Amereida en la pg. 142 dice: &quot;faltan palabras para la forma de nombrar la andada&quot;; sin duda por eso dibujamos, para dar nombre a lo andado y as&iacute; tener palabra; as&iacute; dilucidamos, entonces El Oscuro Mar se clarifica&hellip; faltan palabras porque ellas abren, faltan porque nunca acaban; faltan porque es preciso esclarecer la traves&iacute;a.<br>
+                    </p>
+                    <p align="justify">.5.<br>
+                      <span class="subtitulo">La Solicitud</span></p>
+                    <p align="justify">La poes&iacute;a cuando es jugada se diferencia de la literatura, interviene lo que vulgarmente llamamos vida: esto es La Mano del Mundo, la que toma partido y es vivida como un acto semejante al cotidiano; la poes&iacute;a hecha por todos, axioma del Conde de Lautreamont, pide de cada cual su memoria y su integridad, su mano, su jugada.<br>
+                    </p>
+                    <p align="justify">.6.<br>
+                      <span class="subtitulo">La Invenci&oacute;n</span></p>
+                    <p align="justify">Todo oficio permite, adem&aacute;s de lo propio, otra cosa; posibilita una nueva actividad humana, un quehacer que antes no era posible, el zapatero que finamente enguanta el pie abre el mundo al caminante, a los viajeros a los peregrinos. Los oficios hacen expresiva la posibilidad del ha-lugar, la poes&iacute;a canta a esta instancia de la abertura. Ha de ser El Espejo; el rostro de uno mismo que la poes&iacute;a intenta develar.<br>
+                    </p>
+                    <p align="justify">.7.<br>
+                      <span class="subtitulo">El Reconocimiento</span></p>
+                    <p align="justify">El acto que provoca en el lector el salto del exterior a su intimidad exige de una po&eacute;tica que manifiesta lo extraordinario. Se establece un v&iacute;nculo en el lector que hace de eje entre su mundanidad y lo celeste; esto restituye al cuerpo luego del quiebre; est&aacute; el acto ejecut&aacute;ndose in-situ La Luz de lo Visible. La interioridad el presente hace patente el uno a uno&hellip; as&iacute; ha de leerse.<br>
+                    </p>
+                    <p align="justify">.8.<br>
+                      <span class="subtitulo">La Hospitalidad</span></p>
+                    <p align="justify">Y danzan las partes al ritmo en que impera el habla. El Di&aacute;logo de las Criaturas se posibilita por una palabra que hace regir las suertes nuevas; lo ya creado no basta si no se hospeda en otra criatura cuando ella expresa su carencia y la totalidad en la falta del otro -su complemento-; palabra que permite el di&aacute;logo.<br>
+                    </p>
+                    <p align="justify">.9.<br>
+                      <span class="subtitulo">La Restauraci&oacute;n</span></p>
+                    <p align="justify">Tal acto pide del cuerpo su ejercicio, voluntad y voluptuosidad; el poeta a flor de labios libera por su boca lo inescrito y ah&iacute; dicho; el oidor retiene el retumbar de la palabra po&eacute;tica. Las Partes del Cuerpo como las partes de un todo juegan desde su unicidad hasta sus combinatorias no infinitas. El autor y el lector se integran en una persona: el auctor; tal jugada&hellip; y se rectifican uno al otro.<br>
+                    </p>
+                    <p align="justify">.&Oslash;.<br>
+                      <span class="subtitulo">La Comprensi&oacute;n</span></p>
+                    <p align="justify">Sepa el lector que aqu&iacute; no cesa, que la elecci&oacute;n ha sido suerte de manos dignas. T&oacute;mese ya lo que afuera queda y canta silente lo que se ha dicho&hellip; No cae en la cuenta pues no le tiene y nunca le tuvo; estaba fuera; iba cantando de una en una antes que hiciera decena entera.. Y ah&iacute; estaba, Fuera del &Eacute;ter, fuera de s&iacute; y lejos de todo haciendo al son rimar la lid de este poema y leyendo, c&oacute;mo si no, esas palabras que describieron tenerse cerca, contig&uuml;idad, llamadas prestas que en fin&hellip; vac&iacute;as; y hacen del cero la diferencia.<br>
+                    </p>
+                    <p align="center"></p>
+                <!-- InstanceEndEditable --></div>
+              </div>
+              <!-- end absolutely positioned scrollable area object -->
+              <p><span class="decorrido"> </span></p>
+            </div></td>
+        </tr>
+      </table></td>
+  </tr>
+</table>
+</body>
+<!-- InstanceEnd --></html>

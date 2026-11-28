@@ -1,0 +1,7 @@
+# Dreamweaver
+*.LCK
+_notes/
+TMP*.htm
+.DS_Store
+# driver de cámara Sony DSC-P71, no es parte del sitio
+goods/

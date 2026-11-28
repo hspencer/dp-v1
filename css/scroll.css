@@ -1,0 +1,11 @@
+.scroll {
+	scrollbar-arrow-color:#DBCB8A;
+	scrollbar-track-color:#FFFFCC;
+	scrollbar-face-color:#FFFFCC;
+	scrollbar-highlight-color:#FFFFCC;
+	scrollbar-3dlight-color:#DBCB8A;
+	scrollbar-darkshadow-color:#DBCB8A;
+	scrollbar-shadow-color:#FFFFCC;
+	color: #FFFFFF;
+	border-color: #CFB35C;
+}

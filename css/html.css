@@ -1,0 +1,46 @@
+A:link {color:#CC0000; text-decoration: none} A:visited {color:#CC0000; text-decoration: none} A:hover {color:#FF6600; text-decoration: none} A:active {color:#990000; text-decoration: none}  
+.italic {
+
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	line-height: 14px;
+	font-weight: normal;
+	color: #666666;
+	font-style: italic;
+	text-align: left;
+}
+.pieitalic {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	line-height: 14px;
+	font-weight: normal;
+	color: #000000;
+	text-align: justify;
+	font-style: italic;
+}
+.courier {
+
+	font-family: "Courier New", Courier, mono;
+	font-size: 12px;
+	line-height: 14px;
+	font-weight: normal;
+	color: #666666;
+	text-align: justify;
+}
+.tituloGIGANTE {
+
+
+	font-family: Arial;
+	font-size: 30px;
+	font-weight: normal;
+	color: #CC0000;
+}
+.scroll {
+scrollbar-arrow-color:#DBCB8A; 
+scrollbar-track-color:#FFFFCC; 
+scrollbar-face-color:#FFFFCC; 
+scrollbar-highlight-color:#FFFFCC; 
+scrollbar-3dlight-color:#DBCB8A; 
+scrollbar-darkshadow-color:#DBCB8A; 
+scrollbar-shadow-color:#FFFFCC;
+}

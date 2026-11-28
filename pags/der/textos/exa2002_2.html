@@ -1,0 +1,277 @@
+<html><!-- InstanceBegin template="/Templates/pagina%20derecha%20scrolling.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Ex&aacute;men de Primer A&ntilde;o, Tercer Trimestre, 2002</title>
+<!-- InstanceEndEditable --> 
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<style type="text/css">    
+#divUpControl{position:absolute; width:420; left:10; top:25; z-index:1; text-align: right} 
+#divDownControl{position:absolute; width:420; left:10; top:485; z-index:1; text-align: right} 
+#divContainer{position:absolute; width:400; height:410; overflow:hidden; top:50; left:25; clip:rect(0 400 410 0); visibility:visible} 
+#divContent{
+	position:absolute;
+	top:0;
+	left:0;
+	visibility: visible;
+} 
+
+</style>
+<script language="JavaScript">
+<!--
+function MM_displayStatusMsg(msgStr) { //v1.0
+  status=msgStr;
+  document.MM_returnValue = true;
+}
+//-->
+// begin absolutely positioned scrollable area object scripts 
+// Extension developed by David G. Miles 
+// Original Scrollable Area code developed by Thomas Brattli 
+function verifyCompatibleBrowser(){ 
+    this.ver=navigator.appVersion 
+    this.dom=document.getElementById?1:0 
+    this.ie5=(this.ver.indexOf("MSIE 5")>-1 && this.dom)?1:0; 
+    this.ie4=(document.all && !this.dom)?1:0; 
+    this.ns5=(this.dom && parseInt(this.ver) >= 5) ?1:0; 
+ 
+    this.ns4=(document.layers && !this.dom)?1:0; 
+    this.bw=(this.ie5 || this.ie4 || this.ns4 || this.ns5) 
+    return this 
+} 
+bw=new verifyCompatibleBrowser() 
+ 
+ 
+var speed=50 
+ 
+var loop, timer 
+ 
+function ConstructObject(obj,nest){ 
+    nest=(!nest) ? '':'document.'+nest+'.' 
+    this.el=bw.dom?document.getElementById(obj):bw.ie4?document.all[obj]:bw.ns4?eval(nest+'document.'+obj):0; 
+    this.css=bw.dom?document.getElementById(obj).style:bw.ie4?document.all[obj].style:bw.ns4?eval(nest+'document.'+obj):0; 
+    this.scrollHeight=bw.ns4?this.css.document.height:this.el.offsetHeight 
+    this.clipHeight=bw.ns4?this.css.clip.height:this.el.offsetHeight 
+    this.up=MoveAreaUp;this.down=MoveAreaDown; 
+    this.MoveArea=MoveArea; this.x; this.y; 
+    this.obj = obj + "Object" 
+    eval(this.obj + "=this") 
+    return this 
+} 
+function MoveArea(x,y){ 
+    this.x=x;this.y=y 
+    this.css.left=this.x 
+    this.css.top=this.y 
+} 
+ 
+function MoveAreaDown(move){ 
+	if(this.y>-this.scrollHeight+objContainer.clipHeight){ 
+    this.MoveArea(0,this.y-move) 
+    if(loop) setTimeout(this.obj+".down("+move+")",speed) 
+	} 
+} 
+function MoveAreaUp(move){ 
+	if(this.y<0){ 
+    this.MoveArea(0,this.y-move) 
+    if(loop) setTimeout(this.obj+".up("+move+")",speed) 
+	} 
+} 
+ 
+function PerformScroll(speed){ 
+	if(initialised){ 
+		loop=true; 
+		if(speed>0) objScroller.down(speed) 
+		else objScroller.up(speed) 
+	} 
+} 
+ 
+function CeaseScroll(){ 
+    loop=false 
+    if(timer) clearTimeout(timer) 
+} 
+var initialised; 
+function InitialiseScrollableArea(){ 
+    objContainer=new ConstructObject('divContainer') 
+    objScroller=new ConstructObject('divContent','divContainer') 
+    objScroller.MoveArea(0,0) 
+    objContainer.css.visibility='visible' 
+    initialised=true; 
+} 
+// end absolutely positioned scrollable area object scripts 
+
+</script>
+<link href="../../../css/types.css" rel="stylesheet" type="text/css">
+<link href="../../../css/html.css" rel="stylesheet" type="text/css">
+<!-- InstanceBeginEditable name="head" --><!-- InstanceEndEditable --> 
+<script language="JavaScript" type="text/JavaScript">
+<!--
+function MM_reloadPage(init) {  //reloads the window if Nav4 resized
+  if (init==true) with (navigator) {if ((appName=="Netscape")&&(parseInt(appVersion)==4)) {
+    document.MM_pgW=innerWidth; document.MM_pgH=innerHeight; onresize=MM_reloadPage; }}
+  else if (innerWidth!=document.MM_pgW || innerHeight!=document.MM_pgH) location.reload();
+}
+MM_reloadPage(true);
+//-->
+</script>
+<link href="../../../css/html.css" rel="stylesheet" type="text/css">
+<link href="../../../css/types.css" rel="stylesheet" type="text/css">
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={autoplay:"on",unmuteOverlay:"hidden",splashScreen:false};</script>
+<script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+</head>
+
+<body background="../../../imag/back/Line-Diag%201.gif" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0" onLoad="InitialiseScrollableArea()">
+<table width="100%" height="100%" border="0" align="right" cellpadding="0" cellspacing="0">
+  <tr>
+    <td align="left" valign="top"><br>
+      <table width="450" height="500" border="0" cellpadding="25" cellspacing="0" bgcolor="#FFFFFF">
+        <tr> 
+          <td width="450" height="500" valign="top" bgcolor="#FFFFFF" class="TEXTOiconos"><div align="justify"> 
+              <p> 
+                <!-- begin absolutely positioned scrollable area object-->
+              </p>
+              <div id="divUpControl"> 
+                <div align="right"><a href="javascript:;" class="piered" onMouseOver="PerformScroll(-7)" onMouseOut="CeaseScroll()">[subir 
+                  texto]</a> </div>
+              </div>
+              <div id="divDownControl"> 
+                <div align="right"><a href="javascript:;" class="piered" onMouseOver="PerformScroll(7)" onMouseOut="CeaseScroll()">[bajar 
+                  texto]</a> </div>
+              </div>
+              <div id="divContainer" class="decorrido"> 
+                <div id="divContent"> <!-- InstanceBeginEditable name="EditRegion1" --><strong>Examen 
+                  de Primer A&ntilde;o, <br>
+                  <span class="pie"><em>Lunes 9 de Diciembre</em></span></strong><span class="pie"><em>.</em></span><br>
+                  <br>
+                  <br>
+                  <br>
+                  <br>
+                  Ayer fui a la casa de un amigo fot&oacute;grafo que vivi&oacute; 
+                  algunos a&ntilde;os en Estocolmo y que tuvo la suerte de asistir 
+                  a una exposici&oacute;n de grabados que recog&iacute;a la obra 
+                  del mexicano Jos&eacute; Guadalupe Posada, nacido en Aguascalientes 
+                  en 1852, y muerto en la ciudad de M&eacute;xico en 1913, de 
+                  oficio grabador. <br>
+                  <br>
+                  Ilustr&oacute; cancioneros, cr&oacute;nicas, sainetes costumbristas, 
+                  oracio-nes y cuentos; fund&oacute; los peri&oacute;dicos La 
+                  Gaceta Literaria, El Centavo Perdido y La Casera; tambi&eacute;n 
+                  colabor&oacute; en Revista de M&eacute;xico, El Padre Cobos, 
+                  El teatro, Nuevo Siglo, El Bolet&iacute;n, Argos, La Patria, 
+                  El Ahuizote, El Hijo del Ahuizote, Don Chepito, Fray Gerundio 
+                  y El Fandango. Se estima que es autor de m&aacute;s de 15 mil 
+                  grabados. Este es el afiche de esa exposici&oacute;n y le saqu&eacute; 
+                  algunas fotograf&iacute;as para traerlas hoy.<br>
+                  <br>
+                  <br>
+                  <br>
+                  <br>
+                  <br>
+                  <object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,29,0" width="400" height="274" title="Posada">
+                    <param name="movie" value="../../../imag/ed_imp/posada.swf">
+                    <param name="quality" value="high">
+                    <embed src="../../../imag/ed_imp/posada.swf" quality="high" pluginspage="http://www.macromedia.com/go/getflashplayer" type="application/x-shockwave-flash" width="400" height="274"></embed></object>
+                  <br>
+                  La xilograf&iacute;a de este afiche me impresion&oacute; much&iacute;simo, 
+                  qued&eacute; sobrecogido al verla por primera vez. Aqu&iacute; 
+                  Posada se grab&oacute; a s&iacute; mismo en medio de las faenas 
+                  de su taller; est&aacute; acompa&ntilde;ado por todos: el cajista, 
+                  el componedor de las p&aacute;ginas y el redactor que trae los 
+                  textos en la mano. Pero &eacute;l no est&aacute; enteramente 
+                  presente, est&aacute; absorto en lo que ocurre afuera, toda 
+                  su atenci&oacute;n est&aacute; clavada en una escena violenta, 
+                  los disturbios callejeros entre la milicia y el pueblo, premonitorios 
+                  de la revoluci&oacute;n que se avecina. Y &eacute;l la est&aacute; 
+                  dibujando para dar testimonio de ello en el peri&oacute;dico 
+                  del d&iacute;a siguiente. Este es el a&ntilde;o 1902. <br>
+                  <br>
+                  Digo que esta imagen es sobrecogedora porque ella entera es 
+                  un testimonio del oficio gr&aacute;fico, pero en un grado que 
+                  se inscribe en la &eacute;pica: est&aacute; el taller y sus 
+                  faenas descritas impecablemente, los oficios y con sus artefactos, 
+                  est&aacute; el aire que all&iacute; se respira, la ciudad afuera, 
+                  viviendo su propia epopeya y ah&iacute; est&aacute; Posada para 
+                  ser testigo y dar testimonio de ese tiempo con la justeza propia 
+                  de quien lo est&aacute; viviendo y que, una vez impreso ser&aacute; 
+                  p&uacute;blico, ser&aacute; el &uacute;nico modo que el pueblo 
+                  tendr&aacute; de verse a s&iacute; mismo y pasar&aacute; a formar 
+                  parte de su memoria.<br>
+                  <br>
+                  En Am&eacute;rica, muchas han sido las incursiones de esta natura:<br>
+                  En Chile, existi&oacute; la Lira Popular de la llamada &#8220;literatura 
+                  de cordel&#8221;, porque sus ejemplares eran expuestos en la 
+                  plaza como ropa tendida, para ser le&iacute;da en voz alta por 
+                  los escasos lectores capacitados, escrita en d&eacute;cimas 
+                  porque en esa musicalidad de la rima era como pod&iacute;a retenerse 
+                  en la memoria. Al noreste de Brasil, tambi&eacute;n, se dio 
+                  la mayor fecundidad de estas obras gr&aacute;ficas, quiz&aacute; 
+                  todas ellas inspiradas por la visi&oacute;n &eacute;pica de 
+                  Euclides da Cunha en su obra &#8220;Os Sert&otilde;es&#8221; 
+                  que se nombra en Amereida. 
+                  <p>Este a&ntilde;o, en esta traves&iacute;a, nosotros quisimos 
+                    inscribirnos en esta tradici&oacute;n gr&aacute;fica, no por 
+                    la nostalgia de traer las antiguas t&eacute;cnicas, sino m&aacute;s 
+                    bien pensando en lo directo entre la matriz y el impreso, 
+                    para estar m&aacute;s pr&oacute;ximo a la obra. La xilograf&iacute;a 
+                    y los tipos m&oacute;viles est&aacute;n presentes en el origen 
+                    de la imprenta y constituyen el primer paso en la construcci&oacute;n 
+                    de lo exactamente repetible. Es sin intercalar otros pasos, 
+                    es sin cambios de tama&ntilde;o, sin cambios de intensidad, 
+                    es directo, al alcance de la mano, en el reino de lo t&aacute;ctil, 
+                    adem&aacute;s, perfectamente adecuado al c&aacute;lculo de 
+                    la econom&iacute;a propia de traves&iacute;a. <br>
+                    <br>
+                    <img src="../../../imag/ed_imp/tipos_moviles.JPG" alt="El ajuste de los tipos debía ser impecable, quedar fijos sin ningún juego, pues en la impresión se corren o caen." width="399" height="264"><br>
+                    <br>
+                    Esta traves&iacute;a re&uacute;ne por dos semanas a 6 talleres 
+                    en el lado norte del estero, con campamentos, comedores - 
+                    aulas, cocinas, redes de agua, con cine, lugar de la obra, 
+                    lugar de la palabra po&eacute;tica, casi todo con lo que se 
+                    conforma una polis.<br>
+                    Nosotros quisimos llevar el pulso de ese tiempo, m&aacute;s 
+                    que en el mero registro, generar, a partir de grabados y escritos, 
+                    una invenci&oacute;n editorial en ronda, con los dem&aacute;s 
+                    profesores de taller, con la poes&iacute;a, y con todos quienes 
+                    quisieron participar, en un esfuerzo por invitar e integrar. 
+                    <br>
+                    <br>
+                    Quiz&aacute; ese fue el &uacute;nico logro del Dumu&ntilde;o, 
+                    porque en esa figura de hospitalidad de o&iacute;r y hacer 
+                    con todos, se pudo tentar un modo de c&oacute;mo nos vimos 
+                    y le&iacute;mos a nosotros mismos, construimos nuestra imagen 
+                    en ese grado p&uacute;blico que es leernos como una polis.<br>
+                    <br>
+                    Y esta fidelidad pudo ser verificada y sometida a juicio cada 
+                    vez, para ir avanzando sobre ella, porque se trata de algo 
+                    que no se logra una vez y se descansa, sino que hubo que sostener 
+                    edici&oacute;n a edici&oacute;n.</p>
+                  <p>Esa potencia dar cuenta de las experiencias nosotros la tenemos 
+                    por la relaci&oacute;n de imagen y de texto, entre el dibujo 
+                    y el escrito: &eacute;stas son las notas originales - originadoras 
+                    y ellas son el modo de c&oacute;mo el taller de primer a&ntilde;o 
+                    se origin&oacute; en el estudio, que a la manera de Posada, 
+                    a partir de experiencias vividas, internas y ciertas, el taller 
+                    es capaz de recogerlas con la agudeza de quien observa y la 
+                    fija en el papel. Incluso, ellas son numeradas del uno en 
+                    adelante para poderlas reunir, citar y ordenar cronol&oacute;gicamente, 
+                    armando un compendio cada cual, hilado y coherente. &Eacute;se 
+                    es el relato del estudio y es a partir de este itinerario 
+                    de croquis de observaci&oacute;n que quiere hacer germinar 
+                    en cada cual este modo de enfrentarse y recoger el mundo.</p>
+                  <p>Cabe agradecer aqu&iacute; a todos quienes se hicieron cargo 
+                    de la elaboraci&oacute;n del Dumu&ntilde;o, a los que voluntariamente 
+                    se acercaron y fueron capaces de sostener las diversas faenas, 
+                    a los que ordenaron tipos, a los que imprimieron, inventaron 
+                    y trasnocharon, especialmente a Floro que discretamente nos 
+                    gui&oacute; y nos sostuvo con la poes&iacute;a. A todos ellos, 
+                    gracias.<br>
+                  </p>
+                  <p>&nbsp; </p>
+                  <!-- InstanceEndEditable --></div>
+              </div>
+              <!-- end absolutely positioned scrollable area object -->
+              <p><span class="decorrido"> </span></p>
+            </div></td>
+        </tr>
+      </table></td>
+  </tr>
+</table>
+</body>
+<!-- InstanceEnd --></html>

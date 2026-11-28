@@ -1,0 +1,306 @@
+<html><!-- InstanceBegin template="/Templates/pagina%20derecha%20scrolling.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Hipertexto</title>
+<!-- InstanceEndEditable --> 
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<style type="text/css">    
+#divUpControl{position:absolute; width:420; left:10; top:25; z-index:1; text-align: right} 
+#divDownControl{position:absolute; width:420; left:10; top:485; z-index:1; text-align: right} 
+#divContainer{position:absolute; width:400; height:410; overflow:hidden; top:50; left:25; clip:rect(0 400 410 0); visibility:visible} 
+#divContent{
+	position:absolute;
+	top:0;
+	left:0;
+	visibility: visible;
+} 
+
+</style>
+<script language="JavaScript">
+<!--
+function MM_displayStatusMsg(msgStr) { //v1.0
+  status=msgStr;
+  document.MM_returnValue = true;
+}
+//-->
+// begin absolutely positioned scrollable area object scripts 
+// Extension developed by David G. Miles 
+// Original Scrollable Area code developed by Thomas Brattli 
+function verifyCompatibleBrowser(){ 
+    this.ver=navigator.appVersion 
+    this.dom=document.getElementById?1:0 
+    this.ie5=(this.ver.indexOf("MSIE 5")>-1 && this.dom)?1:0; 
+    this.ie4=(document.all && !this.dom)?1:0; 
+    this.ns5=(this.dom && parseInt(this.ver) >= 5) ?1:0; 
+ 
+    this.ns4=(document.layers && !this.dom)?1:0; 
+    this.bw=(this.ie5 || this.ie4 || this.ns4 || this.ns5) 
+    return this 
+} 
+bw=new verifyCompatibleBrowser() 
+ 
+ 
+var speed=50 
+ 
+var loop, timer 
+ 
+function ConstructObject(obj,nest){ 
+    nest=(!nest) ? '':'document.'+nest+'.' 
+    this.el=bw.dom?document.getElementById(obj):bw.ie4?document.all[obj]:bw.ns4?eval(nest+'document.'+obj):0; 
+    this.css=bw.dom?document.getElementById(obj).style:bw.ie4?document.all[obj].style:bw.ns4?eval(nest+'document.'+obj):0; 
+    this.scrollHeight=bw.ns4?this.css.document.height:this.el.offsetHeight 
+    this.clipHeight=bw.ns4?this.css.clip.height:this.el.offsetHeight 
+    this.up=MoveAreaUp;this.down=MoveAreaDown; 
+    this.MoveArea=MoveArea; this.x; this.y; 
+    this.obj = obj + "Object" 
+    eval(this.obj + "=this") 
+    return this 
+} 
+function MoveArea(x,y){ 
+    this.x=x;this.y=y 
+    this.css.left=this.x 
+    this.css.top=this.y 
+} 
+ 
+function MoveAreaDown(move){ 
+	if(this.y>-this.scrollHeight+objContainer.clipHeight){ 
+    this.MoveArea(0,this.y-move) 
+    if(loop) setTimeout(this.obj+".down("+move+")",speed) 
+	} 
+} 
+function MoveAreaUp(move){ 
+	if(this.y<0){ 
+    this.MoveArea(0,this.y-move) 
+    if(loop) setTimeout(this.obj+".up("+move+")",speed) 
+	} 
+} 
+ 
+function PerformScroll(speed){ 
+	if(initialised){ 
+		loop=true; 
+		if(speed>0) objScroller.down(speed) 
+		else objScroller.up(speed) 
+	} 
+} 
+ 
+function CeaseScroll(){ 
+    loop=false 
+    if(timer) clearTimeout(timer) 
+} 
+var initialised; 
+function InitialiseScrollableArea(){ 
+    objContainer=new ConstructObject('divContainer') 
+    objScroller=new ConstructObject('divContent','divContainer') 
+    objScroller.MoveArea(0,0) 
+    objContainer.css.visibility='visible' 
+    initialised=true; 
+} 
+// end absolutely positioned scrollable area object scripts 
+
+</script>
+<link href="../../../css/types.css" rel="stylesheet" type="text/css">
+<link href="../../../css/html.css" rel="stylesheet" type="text/css">
+<!-- InstanceBeginEditable name="head" --><!-- InstanceEndEditable --> 
+<script language="JavaScript" type="text/JavaScript">
+<!--
+function MM_reloadPage(init) {  //reloads the window if Nav4 resized
+  if (init==true) with (navigator) {if ((appName=="Netscape")&&(parseInt(appVersion)==4)) {
+    document.MM_pgW=innerWidth; document.MM_pgH=innerHeight; onresize=MM_reloadPage; }}
+  else if (innerWidth!=document.MM_pgW || innerHeight!=document.MM_pgH) location.reload();
+}
+MM_reloadPage(true);
+//-->
+</script>
+<link href="../../../css/html.css" rel="stylesheet" type="text/css">
+<link href="../../../css/types.css" rel="stylesheet" type="text/css">
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={autoplay:"on",unmuteOverlay:"hidden",splashScreen:false};</script>
+<script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+</head>
+
+<body background="../../../imag/back/Line-Diag%201.gif" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0" onLoad="InitialiseScrollableArea()">
+<table width="100%" height="100%" border="0" align="right" cellpadding="0" cellspacing="0">
+  <tr>
+    <td align="left" valign="top"><br>
+      <table width="450" height="500" border="0" cellpadding="25" cellspacing="0" bgcolor="#FFFFFF">
+        <tr> 
+          <td width="450" height="500" valign="top" bgcolor="#FFFFFF" class="TEXTOiconos"><div align="justify"> 
+              <p> 
+                <!-- begin absolutely positioned scrollable area object-->
+              </p>
+              <div id="divUpControl"> 
+                <div align="right"><a href="javascript:;" class="piered" onMouseOver="PerformScroll(-7)" onMouseOut="CeaseScroll()">[subir 
+                  texto]</a> </div>
+              </div>
+              <div id="divDownControl"> 
+                <div align="right"><a href="javascript:;" class="piered" onMouseOver="PerformScroll(7)" onMouseOut="CeaseScroll()">[bajar 
+                  texto]</a> </div>
+              </div>
+              <div id="divContainer" class="decorrido"> 
+                <div id="divContent"> <!-- InstanceBeginEditable name="EditRegion1" --><span class="titulo">Sintaxis 
+                  y Metasintaxis</span> <br>
+                  <p class="italic">// Hip&oacute;tesis<br>
+                    (texto/palabras) = sintaxis<br>
+                    (hipertexto/texto) = metasintaxis</p>
+                  <p><br>
+                    <span class="pieitalic"> La sobreabundancia de informaci&oacute;n 
+                    equivale a visualizar una trama. Cualquier palabra, o proceso, 
+                    o forma empujada al l&iacute;mite de su potencial, invierte 
+                    sus caracter&iacute;sticas y la vuelve una forma complementaria.<br>
+                    <strong>Marshall McLuhan</strong></span></p>
+                  <p><span class="italic">// tambi&eacute;n ver:<br>
+                  El texto y el tiempo (<a href="../textos/axis.html">Axis Mundae</a>), la continuidad de dimensiones en virtud de sus largos en el tiempo, con procesos irreversibles, del tipo:<br>
+                  <br>
+                  En un Universo de n dimensiones existen (n (n-1))/2 relaciones bidireccionales<br>
+                  </span>                    <br>
+                  <strong><font color="#CC0000">Paisajes de Papel</font></strong></p>
+                  <p>En su b&uacute;squeda por visualizar espacios extra dimensionales, 
+                    el matem&aacute;tico alem&aacute;n Georg Riemann desarroll&oacute; 
+                    una met&aacute;fora muy sencilla: dos hojas de papel -cada 
+                    una representando un universo bidimensional- pegadas en un 
+                    peque&ntilde;o tramo lineal ubicado al centro de cada hoja. 
+                    Vistas en corte ser&iacute;an dos hip&eacute;rbolas cuyas 
+                    curvas se encuentran en el centro. Luego imagin&oacute; a 
+                    un ser bidimensional transitando de una hoja a la otra pasando 
+                    por este tajo - abertura. Este tr&aacute;nsito consiste, efectivamente 
+                    en un salto extra - dimensional: se ha movido de un mundo 
+                    a otro con las mismas leyes, a otra &quot;planilandia&quot;. 
+                    Quiz&aacute;, este ser est&aacute; desorientado porque el 
+                    paisaje ha cambiado a pesar de la coherencia lineal de su 
+                    traslado. Para un espectador tridimensional, quiz&aacute; 
+                    pueda haberse reflejado, pero para este ser bidimensional, 
+                    este planiland&eacute;s, este reflejo no es perceptible. Este 
+                    tr&aacute;nsito moment&aacute;neamente ha creado la tercera 
+                    dimensi&oacute;n que parad&oacute;jicamente consiste en un 
+                    tajo vac&iacute;o y carente de espacio concreto.<br>
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="../../../imag/materias/planilandia.gif" alt="El tajo entre los dos papeles" width="336" height="163"><br>
+                    <br>
+                    Este ejemplo llevado a la vida cotidiana: Al subir a un ascensor, 
+                    nosotros nunca vemos el conducto vertical de ascenso, a pesar 
+                    de ello, sabemos por un proceso de inferencia que nos hemos 
+                    movido algo puesto que el paisaje cambia ostensiblemente cuando 
+                    las puertas del ascensor de reabren.</p>
+                  <p>Primero: Cabe reconocer la desventaja del texto escrito para 
+                    traer una presencia espacial respecto de una imagen. Esta 
+                    diferencia, coyuntural en el debate del hipertexto, ha diferenciado 
+                    desde siempre a las artes verbales de las artes visuales.<br>
+                    <br>
+                    <object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,29,0" width="380" height="260" title="Planos de Riemann">
+                      <param name="movie" value="../../../imag/materias/riemann.swf">
+                      <param name="quality" value="high">
+                      <embed src="../../../imag/materias/riemann.swf" quality="high" pluginspage="http://www.macromedia.com/go/getflashplayer" type="application/x-shockwave-flash" width="380" height="260"></embed></object>
+                    <br>
+                    <br>
+                    Segundo y m&aacute;s importante: este modelo de representaci&oacute;n 
+                    de dos universos planos y paralelos conectados por este &quot;agujero 
+                    negro de cero largo&quot; es un modo de visualizar la vinculaci&oacute;n 
+                    de los textos. La f&iacute;sica lo llama &quot;superficie 
+                    multiconectada&quot;, en la lectura se llama &quot;hipertexto&quot;.<br>
+                    Los textos impresos son &quot;planilandia&quot;. La interfaz 
+                    natural para los textos son nuestros ojos, que se mueven de 
+                    izquierda a derecha, de arriba hacia abajo pero nunca, a trav&eacute;s. 
+                    Podemos f&iacute;sicamente dar vuelta a la p&aacute;gina pero 
+                    este acto resulta perif&eacute;rico a la continuidad textual, 
+                    es un requerimiento f&iacute;sico que apela a la finitud del 
+                    formato p&aacute;gina: la sintaxis interna del texto le da 
+                    igual valor al car&aacute;cter&quot;espacio&quot; que a dar 
+                    vuelta a la p&aacute;gina. (incluso, yendo m&aacute;s lejos, 
+                    lo podr&iacute;amos representar linealmente). <br>
+                    La presencia de hiperv&iacute;nculos en la continuidad del 
+                    texto interfiere y var&iacute;a la continuidad sint&aacute;ctica. 
+                    La opci&oacute;n est&eacute;tica del hipertexto apela a estas 
+                    posibilidades de irrupci&oacute;n, tanto tem&aacute;tica como 
+                    estructuralmente. Al modo de este tajo en planilandia, los 
+                    v&iacute;nculos le suman una coordenada espacial a este medio 
+                    primordialmente temporal, abriendo una panorama de posibilidades 
+                    al autor. El acto de traspasar por estos v&iacute;nculos siendo 
+                    una continuidad interna del lenguaje, esencialmente crea espacio.<br>
+                    <br>
+                    <br>
+                    <br>
+                    <span class="titulo">Topolog&iacute;a y Lectura</span> <br>
+                  </p>
+                  <p>La Topolog&iacute;a es una rama de las matem&aacute;ticas 
+                    que normalmente no hace ninguna referencia a los n&uacute;meros, 
+                    podr&iacute;amos decir que su campo es &quot;no num&eacute;rico&quot;.</p>
+                  Para un top&oacute;logo un espacio de hipertexto se ver&iacute;a 
+                  como un conjunto de puntos, o mejor dicho, nodos conectados 
+                  por v&iacute;nculos.<br>
+                  <br>
+                  <span class="courier">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I 
+                  + - - - - - - - - - - + 1<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 
+                  _ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 
+                  _ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 
+                  _ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 
+                  _ &nbsp;&nbsp;&nbsp;&nbsp;|<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 
+                  _ |<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+ 
+                  2<br>
+                  <br>
+                  <br>
+                  <br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;- 
+                  [Sup. o &Iacute;ndice]<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cap.1 
+                  -&gt;<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&Iacute;ndice 
+                  + - - - - - - - - - - + Cap.1<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 
+                  _&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 
+                  _&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                  | [Previo <br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Sup.] 
+                  &nbsp;&nbsp;&nbsp;- _ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| 
+                  o Ant.]<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 
+                  _ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| [Sig.]<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cap.2&nbsp;&nbsp; 
+                  - _ &nbsp;|<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+ 
+                  cap.2<br>
+                  </span><br class="courier">
+                  <br>
+                  Aunque este esquema construye un tri&aacute;ngulo, los top&oacute;logos 
+                  (a diferencia de los ge&oacute;metras) no se interesan por el 
+                  largo que puedan tener estos v&iacute;nculos o los &aacute;ngulos 
+                  que formen entre s&iacute;; s&oacute;lo que hay tres nodos y 
+                  que cada uno est&aacute; conectado con el otro. 
+                  <p>En hipertexto, estos nodos ser&aacute;n documentos, por ejemplo, 
+                    un &iacute;ndice y dos cap&iacute;tulos. En este es el ejemplo 
+                    m&aacute;s b&aacute;sico pero n&oacute;tese que el v&iacute;nculo 
+                    entre dos nodos cualquiera variar&aacute; su nombre dependiendo 
+                    de la direcci&oacute;n.<br>
+                    En este caso, siempre el v&iacute;nculo m&aacute;s problem&aacute;tico 
+                    es el &quot;Prev.&quot; o previo, puesto que queda difuso 
+                    el criterio de su nombre, si se trata de un criterio temporal 
+                    (de la lectura, lo que le&iacute; antes) o de la estructura 
+                    editorial (el cap&iacute;tulo previo). Normalmente, en el 
+                    hipertexto, existe un divorcio entre estas dos posibilidades.</p>
+                  <p>Esto obliga a aumentar la cantidad de indicaciones y v&iacute;nculos 
+                    (Anterior, Siguiente, Superior, &Iacute;ndice general, etc.) 
+                    y se comienza a hilvanar un &quot;espacio&quot; de lectura 
+                    donde hay distintos horizontes y niveles de profundidad, art&iacute;culos 
+                    perif&eacute;ricos y ejes centrales. Esto es lo que com&uacute;nmente 
+                    se llama en internet &quot;mapa del sitio&quot; donde se visualiza 
+                    la totalidad de niveles y subniveles expresados jer&aacute;rquicamente 
+                    en una figura. La disciplina que concibe esta figura y se 
+                    ocupa de las relaciones topol&oacute;gicas cuidando la orientaci&oacute;n 
+                    del lector se llama arquitectura de la informaci&oacute;n<br>
+                  </p>
+                  <!-- InstanceEndEditable --></div>
+              </div>
+              <!-- end absolutely positioned scrollable area object -->
+              <p><span class="decorrido"> </span></p>
+            </div></td>
+        </tr>
+      </table></td>
+  </tr>
+</table>
+</body>
+<!-- InstanceEnd --></html>

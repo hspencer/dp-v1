@@ -1,0 +1,244 @@
+<html><!-- InstanceBegin template="/Templates/pagina derecha scrolling.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<!-- InstanceBeginEditable name="doctitle" --> 
+<title>Axis</title>
+<!-- InstanceEndEditable --> 
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<style type="text/css">    
+#divUpControl{position:absolute; width:420; left:10; top:25; z-index:1; text-align: right} 
+#divDownControl{position:absolute; width:420; left:10; top:485; z-index:1; text-align: right} 
+#divContainer{position:absolute; width:400; height:410; overflow:hidden; top:50; left:25; clip:rect(0 400 410 0); visibility:visible} 
+#divContent{
+	position:absolute;
+	top:0;
+	left:0;
+	visibility: visible;
+} 
+
+</style>
+<script language="JavaScript">
+<!--
+function MM_displayStatusMsg(msgStr) { //v1.0
+  status=msgStr;
+  document.MM_returnValue = true;
+}
+//-->
+// begin absolutely positioned scrollable area object scripts 
+// Extension developed by David G. Miles 
+// Original Scrollable Area code developed by Thomas Brattli 
+function verifyCompatibleBrowser(){ 
+    this.ver=navigator.appVersion 
+    this.dom=document.getElementById?1:0 
+    this.ie5=(this.ver.indexOf("MSIE 5")>-1 && this.dom)?1:0; 
+    this.ie4=(document.all && !this.dom)?1:0; 
+    this.ns5=(this.dom && parseInt(this.ver) >= 5) ?1:0; 
+ 
+    this.ns4=(document.layers && !this.dom)?1:0; 
+    this.bw=(this.ie5 || this.ie4 || this.ns4 || this.ns5) 
+    return this 
+} 
+bw=new verifyCompatibleBrowser() 
+ 
+ 
+var speed=50 
+ 
+var loop, timer 
+ 
+function ConstructObject(obj,nest){ 
+    nest=(!nest) ? '':'document.'+nest+'.' 
+    this.el=bw.dom?document.getElementById(obj):bw.ie4?document.all[obj]:bw.ns4?eval(nest+'document.'+obj):0; 
+    this.css=bw.dom?document.getElementById(obj).style:bw.ie4?document.all[obj].style:bw.ns4?eval(nest+'document.'+obj):0; 
+    this.scrollHeight=bw.ns4?this.css.document.height:this.el.offsetHeight 
+    this.clipHeight=bw.ns4?this.css.clip.height:this.el.offsetHeight 
+    this.up=MoveAreaUp;this.down=MoveAreaDown; 
+    this.MoveArea=MoveArea; this.x; this.y; 
+    this.obj = obj + "Object" 
+    eval(this.obj + "=this") 
+    return this 
+} 
+function MoveArea(x,y){ 
+    this.x=x;this.y=y 
+    this.css.left=this.x 
+    this.css.top=this.y 
+} 
+ 
+function MoveAreaDown(move){ 
+	if(this.y>-this.scrollHeight+objContainer.clipHeight){ 
+    this.MoveArea(0,this.y-move) 
+    if(loop) setTimeout(this.obj+".down("+move+")",speed) 
+	} 
+} 
+function MoveAreaUp(move){ 
+	if(this.y<0){ 
+    this.MoveArea(0,this.y-move) 
+    if(loop) setTimeout(this.obj+".up("+move+")",speed) 
+	} 
+} 
+ 
+function PerformScroll(speed){ 
+	if(initialised){ 
+		loop=true; 
+		if(speed>0) objScroller.down(speed) 
+		else objScroller.up(speed) 
+	} 
+} 
+ 
+function CeaseScroll(){ 
+    loop=false 
+    if(timer) clearTimeout(timer) 
+} 
+var initialised; 
+function InitialiseScrollableArea(){ 
+    objContainer=new ConstructObject('divContainer') 
+    objScroller=new ConstructObject('divContent','divContainer') 
+    objScroller.MoveArea(0,0) 
+    objContainer.css.visibility='visible' 
+    initialised=true; 
+} 
+// end absolutely positioned scrollable area object scripts 
+
+</script>
+<link href="../../../css/types.css" rel="stylesheet" type="text/css">
+<link href="../../../css/html.css" rel="stylesheet" type="text/css">
+<!-- InstanceBeginEditable name="head" --><!-- InstanceEndEditable --> 
+<script language="JavaScript" type="text/JavaScript">
+<!--
+function MM_reloadPage(init) {  //reloads the window if Nav4 resized
+  if (init==true) with (navigator) {if ((appName=="Netscape")&&(parseInt(appVersion)==4)) {
+    document.MM_pgW=innerWidth; document.MM_pgH=innerHeight; onresize=MM_reloadPage; }}
+  else if (innerWidth!=document.MM_pgW || innerHeight!=document.MM_pgH) location.reload();
+}
+MM_reloadPage(true);
+//-->
+</script>
+<link href="../../../css/html.css" rel="stylesheet" type="text/css">
+<link href="../../../css/types.css" rel="stylesheet" type="text/css">
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={autoplay:"on",unmuteOverlay:"hidden",splashScreen:false};</script>
+<script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+</head>
+
+<body background="../../../imag/back/Line-Diag%201.gif" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0" onLoad="InitialiseScrollableArea()">
+<table width="100%" height="100%" border="0" align="right" cellpadding="0" cellspacing="0">
+  <tr>
+    <td align="left" valign="top"><br>
+      <table width="450" height="500" border="0" cellpadding="25" cellspacing="0" bgcolor="#FFFFFF">
+        <tr> 
+          <td width="450" height="500" valign="top" bgcolor="#FFFFFF" class="TEXTOiconos"><div align="justify"> 
+              <p> 
+                <!-- begin absolutely positioned scrollable area object-->
+              </p>
+              <div id="divUpControl"> 
+                <div align="right"><a href="javascript:;" class="piered" onMouseOver="PerformScroll(-7)" onMouseOut="CeaseScroll()">[subir 
+                  texto]</a> </div>
+              </div>
+              <div id="divDownControl"> 
+                <div align="right"><a href="javascript:;" class="piered" onMouseOver="PerformScroll(7)" onMouseOut="CeaseScroll()">[bajar 
+                  texto]</a> </div>
+              </div>
+              <div id="divContainer" class="decorrido"> 
+                <div id="divContent"> <!-- InstanceBeginEditable name="EditRegion1" -->
+                  <p><b class="piered">Teor&iacute;a del</b><b class="titulo"> <br>
+                    Axis Mundae<br>
+                    </b><br>
+                    <br>
+                  A partir del modelo de espacio clausurado, es decir, trabajando con dimensiones finitas: 9 dimensiones puntuales, estacionarias en el tiempo y todas sus correspondientes vinculaciones, ya sea como secuencias interpolativas lineales o complejas, generando un total de 72 dimensiones de v&iacute;nculo, que hacen de puentes entres s&iacute;:</p>
+                  <table width="100%"  border="0" cellspacing="0" cellpadding="0">
+                    <tr align="center" valign="top" class="piered">
+                      <td>12<br>
+                        13<br>
+                        14<br>
+                        15<br>
+                        16<br>
+                        17<br>
+                        18<br>
+                        19</td>
+                      <td>21<br>
+                        23<br>
+                        24<br>
+                        25<br>
+                        26<br>
+                        27<br>
+                        28<br>
+                      29</td>
+                      <td>31<br>
+                        32<br>
+                        34<br>
+                        35<br>
+                        36<br>
+                        37<br>
+                        38<br>
+                        39</td>
+                      <td>41<br>
+                        42<br>
+                        43<br>
+                        45<br>
+                        46<br>
+                        47<br>
+                        48<br>
+                        49</td>
+                      <td>51<br>
+                        52<br>
+                        53<br>
+                        54<br>
+                        56<br>
+                        57<br>
+                        58<br>
+                        59</td>
+                      <td>61<br>
+                        62<br>
+                        63<br>
+                        64<br>
+                        65<br>
+                        67<br>
+                        68<br>
+                        69</td>
+                      <td>71<br>
+                        72<br>
+                        73<br>
+                        74<br>
+                        75<br>
+                        76<br>
+                        78<br>
+                        79</td>
+                      <td>81<br>
+                        82<br>
+                        83<br>
+                        84<br>
+                        85<br>
+                        86<br>
+                        87<br>
+                        89</td>
+                      <td>91<br>
+                        92<br>
+                        93<br>
+                        94<br>
+                        95<br>
+                        96<br>
+                        97<br>
+                        98</td>
+                    </tr>
+                  </table>
+                  <p align="left">xy != yx <br>
+                    porque la continudad discursiva sem&aacute;ntica de la &quot;pel&iacute;cula&quot;es irreversible, se puede llegar -de hecho se llega permanentemente- al mismo punto, pero s&oacute;lo por otro camino, distinto desde el que se vino. <br>
+                    <br>
+                    <object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,29,0" width="400" height="330">
+                      <param name="movie" value="../../../imag/textos/axis.swf">
+                      <param name="quality" value="high">
+                      <embed src="../../../imag/textos/axis.swf" quality="high" pluginspage="http://www.macromedia.com/go/getflashplayer" type="application/x-shockwave-flash" width="400" height="330"></embed>
+                    </object>                  
+                    <span class="pienegro">9 dimensiones (trazos de tiempo)- 72 relaciones conectivas cont&iacute;nuas.<br>
+                    </span>                  <br>
+                  &gt;&gt;Experiencia:<br>
+                  <a href="poema_axis_mundae.html" target="_self">Poema Axis Mundae</a>, <a href="http://www.arquitecturaucv.cl/pags/trav/travesias.html" target="_blank">Traves&iacute;a Puerto Madryn</a> junto al Taller de Dise&ntilde;o de Primer A&ntilde;o Dise&ntilde;o, Octubre 2003.<br>
+                  En esta traves&iacute;a se realizaron actos o jugadas dentro del universo del Axis Mundae, conform&aacute;ndose partidas de 17 saltos, recorriendo 9 dimensiones y sus &quot;entre&quot;. </p>
+                  <!-- InstanceEndEditable --></div>
+              </div>
+              <!-- end absolutely positioned scrollable area object -->
+              <p><span class="decorrido"> </span></p>
+            </div></td>
+        </tr>
+      </table></td>
+  </tr>
+</table>
+</body>
+<!-- InstanceEnd --></html>

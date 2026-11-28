@@ -1,0 +1,163 @@
+<html>
+<head>
+<title>la unidad discreta del sentido</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<style type="text/css">    
+#divUpControl{position:absolute; width:420; left:10; top:25; z-index:1; text-align: right} 
+#divDownControl{position:absolute; width:420; left:10; top:485; z-index:1; text-align: right} 
+#divContainer{position:absolute; width:400; height:410; overflow:hidden; top:50; left:25; clip:rect(0 400 410 0); visibility:hidden} 
+#divContent{position:absolute; top:0; left:0} 
+
+</style>
+<script language="JavaScript">
+<!--
+function MM_displayStatusMsg(msgStr) { //v1.0
+  status=msgStr;
+  document.MM_returnValue = true;
+}
+//-->
+// begin absolutely positioned scrollable area object scripts 
+// Extension developed by David G. Miles 
+// Original Scrollable Area code developed by Thomas Brattli 
+function verifyCompatibleBrowser(){ 
+    this.ver=navigator.appVersion 
+    this.dom=document.getElementById?1:0 
+    this.ie5=(this.ver.indexOf("MSIE 5")>-1 && this.dom)?1:0; 
+    this.ie4=(document.all && !this.dom)?1:0; 
+    this.ns5=(this.dom && parseInt(this.ver) >= 5) ?1:0; 
+ 
+    this.ns4=(document.layers && !this.dom)?1:0; 
+    this.bw=(this.ie5 || this.ie4 || this.ns4 || this.ns5) 
+    return this 
+} 
+bw=new verifyCompatibleBrowser() 
+ 
+ 
+var speed=50 
+ 
+var loop, timer 
+ 
+function ConstructObject(obj,nest){ 
+    nest=(!nest) ? '':'document.'+nest+'.' 
+    this.el=bw.dom?document.getElementById(obj):bw.ie4?document.all[obj]:bw.ns4?eval(nest+'document.'+obj):0; 
+    this.css=bw.dom?document.getElementById(obj).style:bw.ie4?document.all[obj].style:bw.ns4?eval(nest+'document.'+obj):0; 
+    this.scrollHeight=bw.ns4?this.css.document.height:this.el.offsetHeight 
+    this.clipHeight=bw.ns4?this.css.clip.height:this.el.offsetHeight 
+    this.up=MoveAreaUp;this.down=MoveAreaDown; 
+    this.MoveArea=MoveArea; this.x; this.y; 
+    this.obj = obj + "Object" 
+    eval(this.obj + "=this") 
+    return this 
+} 
+function MoveArea(x,y){ 
+    this.x=x;this.y=y 
+    this.css.left=this.x 
+    this.css.top=this.y 
+} 
+ 
+function MoveAreaDown(move){ 
+	if(this.y>-this.scrollHeight+objContainer.clipHeight){ 
+    this.MoveArea(0,this.y-move) 
+    if(loop) setTimeout(this.obj+".down("+move+")",speed) 
+	} 
+} 
+function MoveAreaUp(move){ 
+	if(this.y<0){ 
+    this.MoveArea(0,this.y-move) 
+    if(loop) setTimeout(this.obj+".up("+move+")",speed) 
+	} 
+} 
+ 
+function PerformScroll(speed){ 
+	if(initialised){ 
+		loop=true; 
+		if(speed>0) objScroller.down(speed) 
+		else objScroller.up(speed) 
+	} 
+} 
+ 
+function CeaseScroll(){ 
+    loop=false 
+    if(timer) clearTimeout(timer) 
+} 
+var initialised; 
+function InitialiseScrollableArea(){ 
+    objContainer=new ConstructObject('divContainer') 
+    objScroller=new ConstructObject('divContent','divContainer') 
+    objScroller.MoveArea(0,0) 
+    objContainer.css.visibility='visible' 
+    initialised=true; 
+} 
+// end absolutely positioned scrollable area object scripts 
+
+</script>
+<link href="../../../css/types.css" rel="stylesheet" type="text/css">
+<link href="../../../css/html.css" rel="stylesheet" type="text/css">
+</head>
+
+<body background="../../../imag/back/Line-Diag%201.gif" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0" onLoad="InitialiseScrollableArea()">
+<table width="100%" border="0" align="right" cellpadding="0" cellspacing="0">
+  <tr>
+    <td align="left"><br>
+      <table width="450" height="500" border="0" cellpadding="25" cellspacing="0" bgcolor="#FFFFFF">
+        <tr> 
+          <td width="446" height="123" valign="top" bgcolor="#FFFFFF" class="TEXTOiconos"><div align="justify"> 
+              <p> 
+                <!-- begin absolutely positioned scrollable area object-->
+              </p>
+              <div id="divUpControl"> 
+                <div align="right"><a href="javascript:;" class="piered" onMouseOver="PerformScroll(-7)" onMouseOut="CeaseScroll()">[subir 
+                  texto]</a> </div>
+              </div>
+              <div id="divDownControl"> 
+                <div align="right"><a href="javascript:;" class="piered" onMouseOver="PerformScroll(7)" onMouseOut="CeaseScroll()">[bajar 
+                  texto]</a> </div>
+              </div>
+              <div id="divContainer" class="decorrido"> 
+                <div id="divContent"> 
+                  <p><span class="titulo">la unidad discreta del sentido</span><br>
+                    <br>
+                    <br>
+                    En la p&aacute;gina impresa, el m&oacute;dulo de la secuencia, 
+                    o sea la p&aacute;gina como campo, es igual al formato - hoja 
+                    de papel (salvo cuando un edici&oacute;n que incluya desplegables, 
+                    pero en t&eacute;rminos generales es igual).<br>
+                    <br>
+                    En la pantalla, en cambio, el m&oacute;dulo puede diferir 
+                    del formato, en cuanto &eacute;ste est&aacute; determinado 
+                    por la proporci&oacute;n visible (4:3 como campo visible - 
+                    pantalla) pero el m&oacute;dulo corresponde a una unidad narrativa 
+                    que puede variar dependiendo de la naturaleza de lo tratado 
+                    que est&aacute; determinado por su <strong>cohesi&oacute;n 
+                    sem&aacute;ntica </strong>(por ejemplo, en el presente sitio, 
+                    hay p&aacute;ginas derechas fijas y otras con desplazamiento 
+                    de texto). O sea, como en hipertexto no existe comienzo ni 
+                    final porque no hay una secuencia &uacute;nica, cada unidad 
+                    debe dar cuenta claramente de su ocupaci&oacute;n, conform&aacute;ndose 
+                    como una unidad de sentido. </p>
+                  <p>Por esto, el traspaso de un medio impreso a uno hipertextual 
+                    no es directo, puede implicar en un primer momento una frag-mentaci&oacute;n 
+                    del texto original para dar paso a las dimesiones contenidas: 
+                    esto es un proceso de abstracci&oacute;n, pues, cada unidad 
+                    soporta el total, a la manera de un nodo estructural de un 
+                    puente que recibe y concentra esfuerzos de <em>n</em> direcciones.<br>
+                    Es por esto que en el taller de construcci&oacute;n de dise&ntilde;o 
+                    gr&aacute;fico se estudian las estructuras constructivas y 
+                    naturales, pues en ellas se puede ver el dibujo eficiente 
+                    de las fuerzas invisibles para ordenarlas, separar, por ejemplo, 
+                    las tracciones de las compresiones. Esto es saber que cada 
+                    unidad est&aacute; relacionada de distinta manera con otra, 
+                    incluso haciendo el distingo que AB no es igual a BA, como 
+                    <a href="../colofon/pascal.html" target="der">la secuencia de Pascal</a> no lo 
+                    hace.</p>
+                </div>
+              </div>
+              <!-- end absolutely positioned scrollable area object -->
+              <p><span class="decorrido"> </span></p>
+            </div></td>
+        </tr>
+      </table></td>
+  </tr>
+</table>
+</body>
+</html>

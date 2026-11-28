@@ -7,6 +7,8 @@ Sitio web de **2003** (archivos fechados entre enero de 2003 y marzo de 2004), h
 Católica de Valparaíso. Es una reflexión formal sobre el oficio gráfico, publicada como una
 edición digital que se lee **en doble página**.
 
+En línea: [herbertspencer.net/dp-v1](http://herbertspencer.net/dp-v1/)
+
 Esta es la **primera versión** del proyecto. Una versión posterior está en
 [herbertspencer.net/dp-old](http://herbertspencer.net/dp-old/).
 

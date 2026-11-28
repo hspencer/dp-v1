@@ -10,7 +10,7 @@ edición digital que se lee **en doble página**.
 En línea: [herbertspencer.net/dp-v1](http://herbertspencer.net/dp-v1/)
 
 Esta es la **primera versión** del proyecto. Una versión posterior está en
-[herbertspencer.net/dp-old](http://herbertspencer.net/dp-old/).
+[herbertspencer.net/dp-v2](http://herbertspencer.net/dp-v2/).
 
 ## La idea
 
